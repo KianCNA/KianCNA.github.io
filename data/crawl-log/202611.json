@@ -110,6 +110,17 @@
       "sections": 32,
       "items": 46563,
       "status": "success"
+    },
+    {
+      "run_id": "46311061401",
+      "mode": "full",
+      "trigger": "workflow_dispatch",
+      "started_at": "2026-11-29T21:14:56Z",
+      "finished_at": "2026-11-29T21:38:25Z",
+      "duration_sec": 1409,
+      "sections": 32,
+      "items": 46563,
+      "status": "success"
     }
   ]
 }
