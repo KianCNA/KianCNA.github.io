@@ -1,202 +1,202 @@
 {
-  "updated": "2026-11-29 00:31:33",
+  "updated": "2026-11-29 01:01:57",
   "default": "beijing",
   "sections": [
     {
       "section": "quanguo",
       "name": "全网(全国)",
       "total": 2874,
-      "updated": "2026-11-29 00:12:21"
+      "updated": "2026-11-29 00:44:22"
     },
     {
       "section": "anhui",
       "name": "安徽",
       "total": 1128,
-      "updated": "2026-11-29 00:17:28"
+      "updated": "2026-11-29 00:50:22"
     },
     {
       "section": "beijing",
       "name": "北京",
       "total": 1383,
-      "updated": "2026-11-29 00:13:06"
+      "updated": "2026-11-29 00:44:51"
     },
     {
       "section": "chongqing",
       "name": "重庆",
       "total": 1296,
-      "updated": "2026-11-29 00:27:06"
+      "updated": "2026-11-29 00:57:26"
     },
     {
       "section": "fujian",
       "name": "福建",
       "total": 1589,
-      "updated": "2026-11-29 00:17:57"
+      "updated": "2026-11-29 00:51:15"
     },
     {
       "section": "gansu",
       "name": "甘肃",
       "total": 1442,
-      "updated": "2026-11-29 00:30:05"
+      "updated": "2026-11-29 01:00:41"
     },
     {
       "section": "guangdong",
       "name": "广东",
       "total": 3470,
-      "updated": "2026-11-29 00:25:32"
+      "updated": "2026-11-29 00:56:02"
     },
     {
       "section": "guangxi",
       "name": "广西",
       "total": 1317,
-      "updated": "2026-11-29 00:26:03"
+      "updated": "2026-11-29 00:56:38"
     },
     {
       "section": "guizhou",
       "name": "贵州",
       "total": 522,
-      "updated": "2026-11-29 00:28:02"
+      "updated": "2026-11-29 00:59:16"
     },
     {
       "section": "hainan",
       "name": "海南",
       "total": 935,
-      "updated": "2026-11-29 00:26:28"
+      "updated": "2026-11-29 00:57:02"
     },
     {
       "section": "hebei",
       "name": "河北",
       "total": 2508,
-      "updated": "2026-11-29 00:13:49"
+      "updated": "2026-11-29 00:46:11"
     },
     {
       "section": "heilongjiang",
       "name": "黑龙江",
       "total": 481,
-      "updated": "2026-11-29 00:15:54"
+      "updated": "2026-11-29 00:47:57"
     },
     {
       "section": "henan",
       "name": "河南",
       "total": 4179,
-      "updated": "2026-11-29 00:20:50"
+      "updated": "2026-11-29 00:53:06"
     },
     {
       "section": "hubei",
       "name": "湖北",
       "total": 1226,
-      "updated": "2026-11-29 00:23:36"
+      "updated": "2026-11-29 00:54:36"
     },
     {
       "section": "hunan",
       "name": "湖南",
       "total": 1573,
-      "updated": "2026-11-29 00:24:01"
+      "updated": "2026-11-29 00:55:31"
     },
     {
       "section": "jiangsu",
       "name": "江苏",
       "total": 1769,
-      "updated": "2026-11-29 00:16:37"
+      "updated": "2026-11-29 00:49:29"
     },
     {
       "section": "jiangxi",
       "name": "江西",
       "total": 2450,
-      "updated": "2026-11-29 00:19:54"
+      "updated": "2026-11-29 00:51:47"
     },
     {
       "section": "jilin",
       "name": "吉林",
       "total": 925,
-      "updated": "2026-11-29 00:15:37"
+      "updated": "2026-11-29 00:47:39"
     },
     {
       "section": "liaoning",
       "name": "辽宁",
       "total": 911,
-      "updated": "2026-11-29 00:15:03"
+      "updated": "2026-11-29 00:47:09"
     },
     {
       "section": "neimenggu",
       "name": "内蒙古",
       "total": 961,
-      "updated": "2026-11-29 00:14:33"
+      "updated": "2026-11-29 00:46:48"
     },
     {
       "section": "ningxia",
       "name": "宁夏",
       "total": 1320,
-      "updated": "2026-11-29 00:31:12"
+      "updated": "2026-11-29 01:01:42"
     },
     {
       "section": "qinghai",
       "name": "青海",
-      "total": 525,
-      "updated": "2026-11-29 00:30:23"
+      "total": 524,
+      "updated": "2026-11-29 01:01:01"
     },
     {
       "section": "shaanxi",
       "name": "陕西",
       "total": 712,
-      "updated": "2026-11-29 00:29:24"
+      "updated": "2026-11-29 01:00:19"
     },
     {
       "section": "shandong",
       "name": "山东",
       "total": 1817,
-      "updated": "2026-11-29 00:20:17"
+      "updated": "2026-11-29 00:52:11"
     },
     {
       "section": "shanghai",
       "name": "上海",
       "total": 1039,
-      "updated": "2026-11-29 00:16:14"
+      "updated": "2026-11-29 00:48:46"
     },
     {
       "section": "shanxi",
       "name": "山西",
       "total": 1372,
-      "updated": "2026-11-29 00:14:09"
+      "updated": "2026-11-29 00:46:30"
     },
     {
       "section": "sichuan",
       "name": "四川",
       "total": 1659,
-      "updated": "2026-11-29 00:27:42"
+      "updated": "2026-11-29 00:59:01"
     },
     {
       "section": "tianjin",
       "name": "天津",
       "total": 684,
-      "updated": "2026-11-29 00:13:23"
+      "updated": "2026-11-29 00:45:10"
     },
     {
       "section": "xinjiang",
       "name": "新疆",
       "total": 1154,
-      "updated": "2026-11-29 00:31:33"
+      "updated": "2026-11-29 01:01:57"
     },
     {
       "section": "xizang",
       "name": "西藏",
       "total": 648,
-      "updated": "2026-11-29 00:28:55"
+      "updated": "2026-11-29 01:00:02"
     },
     {
       "section": "yunnan",
       "name": "云南",
       "total": 1539,
-      "updated": "2026-11-29 00:28:33"
+      "updated": "2026-11-29 00:59:46"
     },
     {
       "section": "zhejiang",
       "name": "浙江",
       "total": 1332,
-      "updated": "2026-11-29 00:16:55"
+      "updated": "2026-11-29 00:49:47"
     }
   ],
   "quanguo_total": 2874,
-  "prov_total": 43406,
+  "prov_total": 43405,
   "prov_dist": {
     "个人资费": {
       "营销活动": 12464,
@@ -208,7 +208,7 @@
     "政企资费": {
       "加装包": 1020,
       "套餐": 1361,
-      "营销活动": 785,
+      "营销活动": 784,
       "其他业务": 51
     }
   },
@@ -548,9 +548,9 @@
       }
     },
     "qinghai": {
-      "total": 525,
+      "total": 524,
       "personal": 493,
-      "gq": 32,
+      "gq": 31,
       "dist": {
         "个人资费": {
           "套餐": 136,
@@ -560,7 +560,7 @@
           "其他业务": 94
         },
         "政企资费": {
-          "营销活动": 20,
+          "营销活动": 19,
           "加装包": 5,
           "套餐": 7
         }
