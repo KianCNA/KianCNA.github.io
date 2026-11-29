@@ -50,7 +50,7 @@ jobs:
         run: |
           set -e
           DEADLINE=$(( $(date -u +%s) + 100 * 60 ))
-          API_BASE="${API_BASE:-https://socialist-cow-d3glswv91d832ff2d-1252525450.ap-shanghai.app.tcloudbase.com/api}"
+          # 已不依赖后端 API：调度状态与订阅省份全部读仓库静态文件
           # 节奏（2026-11-26 调整）：
           #   全量轮抓完 → 间隔 30 分钟 → 再抓
           #   优先轮（只抓订阅省份）抓完 → 间隔 15 分钟 → 再抓
@@ -145,9 +145,17 @@ jobs:
             echo $(( $(date -u +%s) - UPDATED_TS ))
           }
 
-          # 后端调度状态：last_full / last_priority 的完成时刻，决定下一轮该抓什么
+          # 调度状态改读仓库静态文件 data/sched.json（由 mobile-build 每轮结束时写入，
+          # 随数据一起 commit 上线），不再调后端。2026-11-29 起机器侧与后端完全解耦：
+          # CloudBase 免费版 3,000 资源点/月曾被心跳 144 次/天 + 抓取上报打爆导致整站
+          # 停服（全部接口 410）。剥离后后端只服务人类操作，免费额度用不完。
+          RAW="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main"
           sched_json() {
-            curl -fsSL --max-time 20 "${API_BASE}/internal/sched" 2>/dev/null || true
+            local j
+            j=$(curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' \
+              "${RAW}/data/sched.json?t=$(date -u +%s)" 2>/dev/null) || j=""
+            [ -n "$j" ] || return 0
+            printf '%s' "$j" | jq -c '{ok:true, state:{last_full:{at:(.last_full // "")}, last_priority:{at:(.last_priority // "")}}}' 2>/dev/null || true
           }
 
           age_of() {
@@ -158,10 +166,14 @@ jobs:
             echo $(( $(date -u +%s) - ts ))
           }
 
-          # 把所有账号订阅里的省份聚合成 focus 抓取目标（后端只返回去重省份，不含身份信息）
+          # 订阅省份聚合改读仓库静态文件 data/focus.json（账号在后台增删改订阅时由
+          # 后端异步推送到仓库，写入次数等于人手操作次数），不再每次循环调后端。
           priority_provs() {
-            curl -fsSL --max-time 20 "${API_BASE}/internal/priority-targets" 2>/dev/null \
-              | jq -r '.focus_provs // empty' 2>/dev/null || echo ""
+            local j
+            j=$(curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' \
+              "${RAW}/data/focus.json?t=$(date -u +%s)" 2>/dev/null) || j=""
+            [ -n "$j" ] || return 0
+            printf '%s' "$j" | jq -r '.focus_provs // empty' 2>/dev/null || true
           }
 
           dispatch_build() {

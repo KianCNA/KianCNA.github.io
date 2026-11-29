@@ -74,7 +74,7 @@
       <div class="sub" id="sub">正在加载…</div>
     </div>
     <div class="acts">
-      <button class="btn" id="cleanup" style="display:none">清理旧日志</button>
+      
       <button class="btn pri" id="reload">刷新</button>
     </div>
   </div>
@@ -113,8 +113,15 @@
   if (!window.TC) return;
   if (!TC.guard()) return;
 
+  /* 2026-11-29 改造：日志页不再调后端。
+     历史明细 ← data/crawl-log/<YYYYMM>.json（抓取工作流每轮 commit 时写入）
+     调度状态 ← data/sched.json
+     实时进度 ← GitHub Actions 匿名接口（公开仓库可直读，不消耗任何自有额度）
+     好处：后端免费额度耗尽时日志页照样能用，也不再 30 秒打一次后端。 */
+  var REPO = 'KianCNA/KianCNA.github.io';
+  var GH = 'https://api.github.com/repos/' + REPO;
   var $ = function (id) { return document.getElementById(id); };
-  var timer = null;
+  var histTimer = null, liveTimer = null;
 
   function toast(m) {
     var t = $('toast');
@@ -126,8 +133,7 @@
 
   function pdate(s) {
     if (!s) return null;
-    var t = String(s).trim().replace(' ', 'T').replace(/([+-]\d{2})$/, '$1:00');
-    var d = new Date(t);
+    var d = new Date(String(s).trim().replace(' ', 'T'));
     return isNaN(d.getTime()) ? null : d;
   }
 
@@ -152,47 +158,53 @@
     return Math.floor(s / 3600) + ' 小时前';
   }
 
+  async function jget(url) {
+    var r = await fetch(url, { cache: 'no-cache', headers: { 'Accept': 'application/json' } });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }
+
   var STATUS = {
     success: ['ok', '成功'], failure: ['bad', '失败'],
     cancelled: ['warn', '取消'], running: ['run', '进行中']
   };
   var MODE = { full: '全量', focus: '重点', priority: '优先' };
-  var TRIG = { heartbeat: '心跳', cron: '定时', manual: '手动', refresh: '刷新按钮', priority: '优先轮', dispatch: '派发' };
+  var TRIG = {
+    heartbeat: '心跳', cron: '定时', manual: '手动', refresh: '刷新按钮',
+    priority: '优先轮', dispatch: '派发', schedule: '定时'
+  };
 
-  function paintLive(d) {
+  function paintLive(act, steps, last) {
     var box = $('liveBox');
-    var g = d.github || {};
-    var a = g.active;
-    var cur = d.current;
-    if (!a && !cur) {
+    if (!act) {
       $('liveHint').textContent = '空闲';
-      var last = g.last;
+      var st = last ? (STATUS[last.conclusion || last.status] || ['', '']) [1] : '';
       box.innerHTML = '<div class="live"><span class="dot"></span><span class="nm">当前没有抓取在跑</span>' +
-        '<span class="st">' + (last ? '最近一轮：' + last.name + ' · ' + hhmm(pdate(last.created_at)) + ' · ' +
-        (STATUS[last.status === 'completed' ? (last.conclusion || 'success') : last.status] || ['', last.status])[1] : '') +
+        '<span class="st">' + (last ? '最近一轮：' + hhmm(pdate(last.run_started_at || last.created_at)) + ' · ' + st : '') +
         '</span></div>';
       return;
     }
-    $('liveHint').textContent = a ? 'GitHub 正在运行' : '数据库有未收尾记录';
-    var startAt = pdate(a && a.run_started_at) || pdate(cur && cur.started_at);
+    $('liveHint').textContent = act.status === 'in_progress' ? 'GitHub 正在运行' : '排队中';
+    var startAt = pdate(act.run_started_at || act.created_at);
     var elapsed = startAt ? Math.round((Date.now() - startAt.getTime()) / 1000) : null;
-    var steps = (g.steps || []).filter(function (s) { return s.status !== 'queued'; });
-    var done = steps.filter(function (s) { return s.status === 'completed'; }).length;
+    var list = (steps || []).filter(function (s) { return s.status !== 'queued'; });
+    var done = list.filter(function (s) { return s.status === 'completed'; }).length;
     var nowStep = null;
-    for (var i = 0; i < steps.length; i++) { if (steps[i].status === 'in_progress') { nowStep = steps[i]; break; } }
-    var total = g.steps ? g.steps.length : 0;
-    var pct = total ? Math.round((done / total) * 100) : 0;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].status === 'in_progress') { nowStep = list[i]; break; }
+    }
+    var total = (steps || []).length;
+    var pct = total ? Math.round(done / total * 100) : 0;
 
     var html = '<div class="live"><span class="dot run"></span>' +
-      '<span class="nm">' + (a ? a.name : '进行中') + '</span>' +
-      '<span class="st">已运行 ' + dur(elapsed) + (nowStep ? ' · 当前步骤：' + nowStep.name : '') +
-      (cur && cur.trigger_type ? ' · 触发：' + (TRIG[cur.trigger_type] || cur.trigger_type) : '') + '</span></div>';
+      '<span class="nm">' + (act.name || '抓取') + '</span>' +
+      '<span class="st">已运行 ' + dur(elapsed) + (nowStep ? ' · 当前步骤：' + nowStep.name : '') + '</span></div>';
     html += '<div class="bar"><i style="width:' + Math.min(100, pct) + '%"></i></div>';
-    html += '<div class="st" style="font-size:12.5px;color:var(--tx2)">步骤 ' + done + ' / ' + (g.steps ? g.steps.length : 0) + ' 完成' +
-      (a ? ' · <a href="' + a.html_url + '" target="_blank" rel="noopener" style="color:var(--ac)">查看 GitHub 运行</a>' : '') + '</div>';
-    if (g.steps && g.steps.length) {
+    html += '<div class="st" style="font-size:12.5px;color:var(--tx2)">步骤 ' + done + ' / ' + total + ' 完成 · ' +
+      '<a href="' + act.html_url + '" target="_blank" rel="noopener" style="color:var(--ac)">查看 GitHub 运行</a></div>';
+    if (total) {
       html += '<div class="steps">';
-      g.steps.forEach(function (s) {
+      (steps || []).forEach(function (s) {
         var cls = 'step';
         if (s.status === 'completed') cls += s.conclusion === 'success' ? ' done' : ' fail';
         else if (s.status === 'in_progress') cls += ' now';
@@ -203,101 +215,140 @@
     box.innerHTML = html;
   }
 
-  function paintSum(s, sched) {
-    s = s || {};
-    var rate = s.runs ? (Number(s.fails) / Number(s.runs) * 100) : 0;
+  function paintSum(runs, sched) {
+    var now = Date.now(), day = 86400000;
+    var d24 = (runs || []).filter(function (r) {
+      var t = pdate(r.finished_at || r.started_at);
+      return t && now - t.getTime() <= day;
+    });
+    var fails = d24.filter(function (r) { return r.status === 'failure'; }).length;
+    var durSum = 0, secSum = 0, itemSum = 0, n = 0;
+    d24.forEach(function (r) {
+      if (r.duration_sec) { durSum += Number(r.duration_sec); n++; }
+      secSum += Number(r.sections || 0);
+      itemSum += Number(r.items || 0);
+    });
+    var avgDur = n ? Math.round(durSum / n) : null;
+    var rate = durSum ? (secSum / (durSum / 60)).toFixed(1) : '—';
     var cells = [
-      ['轮次', (s.runs || 0), '轮'],
-      ['失败', (s.fails || 0), '轮'],
-      ['成功率', s.runs ? (100 - rate).toFixed(1) : '—', '%'],
-      ['平均耗时', s.avg_sec == null ? '—' : dur(s.avg_sec), ''],
-      ['套餐总量', (s.items || 0), '条'],
-      ['平均速度', s.avg_per_min || '—', '板块/分']
+      ['轮次', d24.length, '轮'],
+      ['失败', fails, '轮'],
+      ['成功率', d24.length ? (100 - fails / d24.length * 100).toFixed(1) : '—', '%'],
+      ['平均耗时', avgDur == null ? '—' : dur(avgDur), ''],
+      ['套餐总量', itemSum, '条'],
+      ['平均速度', rate, '板块/分']
     ];
     $('sum').innerHTML = cells.map(function (c) {
       return '<div class="kv"><div class="k">' + c[0] + '</div><div class="v">' + c[1] +
         (c[2] ? '<small>' + c[2] + '</small>' : '') + '</div></div>';
     }).join('');
 
-    var st = (sched && sched.state) || {};
-    var lf = st.last_full ? pdate(st.last_full.at) : null;
-    var lp = st.last_priority ? pdate(st.last_priority.at) : null;
-    var lfo = st.last_focus ? pdate(st.last_focus.at) : null;
-    $('schedNote').textContent = '调度状态：全量最后完成 ' + (lf ? hhmm(lf) + '（' + ago(lf) + '）' : '无记录') +
+    var lf = sched && sched.last_full ? pdate(sched.last_full) : null;
+    var lp = sched && sched.last_priority ? pdate(sched.last_priority) : null;
+    $('schedNote').textContent = '调度状态（读仓库 data/sched.json）：全量最后完成 ' +
+      (lf ? hhmm(lf) + '（' + ago(lf) + '）' : '无记录') +
       '；优先最后完成 ' + (lp ? hhmm(lp) + '（' + ago(lp) + '）' : '无记录') +
-      (lfo ? '；重点最后完成 ' + hhmm(lfo) : '') + '。目标节奏：优先每 15 分钟一轮、全量每 30 分钟一轮。';
+      '。目标节奏：优先每 15 分钟一轮、全量每 30 分钟一轮。';
   }
 
   function paintRows(runs) {
     var tb = $('rows');
     if (!runs || !runs.length) {
-      tb.innerHTML = '<tr><td colspan="9" class="empty">暂无记录。抓取完成后会自动写入。</td></tr>';
+      tb.innerHTML = '<tr><td colspan="9" class="empty">暂无记录。抓取完成后会自动写入 data/crawl-log。</td></tr>';
       $('cnt').textContent = '';
       return;
     }
     $('cnt').textContent = '共 ' + runs.length + ' 条';
     tb.innerHTML = runs.map(function (r) {
-      var s = STATUS[r.status] || ['warn', r.status || '—'];
+      var st = STATUS[r.status] || ['warn', r.status || '—'];
       var d = pdate(r.started_at);
-      var sec = r.duration_sec != null ? r.duration_sec : (d && r.status === 'running' ? Math.round((Date.now() - d.getTime()) / 1000) : null);
-      var secs = (r.sections_total ? ((r.sections_done || 0) + '/' + r.sections_total) : '—');
+      var secs = r.sections == null ? '—' : r.sections;
+      var spm = (r.sections && r.duration_sec) ? (r.sections / (r.duration_sec / 60)).toFixed(1) : '—';
       return '<tr>' +
         '<td>' + hhmm(d) + '</td>' +
         '<td><span class="tag mode">' + (MODE[r.mode] || r.mode || '—') + '</span></td>' +
-        '<td>' + (TRIG[r.trigger_type] || r.trigger_type || '—') + '</td>' +
-        '<td><span class="tag ' + s[0] + '">' + s[1] + '</span></td>' +
-        '<td class="num">' + dur(sec) + '</td>' +
+        '<td>' + (TRIG[r.trigger] || r.trigger || '—') + '</td>' +
+        '<td><span class="tag ' + st[0] + '">' + st[1] + '</span></td>' +
+        '<td class="num">' + dur(r.duration_sec) + '</td>' +
         '<td class="num">' + secs + '</td>' +
-        '<td class="num">' + (r.items_total == null ? '—' : r.items_total) + '</td>' +
-        '<td class="num">' + (r.items_per_min == null ? '—' : r.items_per_min) + '</td>' +
-        '<td style="white-space:normal;max-width:260px;color:var(--tx2)">' + (r.note || '') + '</td>' +
+        '<td class="num">' + (r.items == null ? '—' : r.items) + '</td>' +
+        '<td class="num">' + spm + '</td>' +
+        '<td style="white-space:normal;max-width:260px;color:var(--tx2)">' +
+          (r.status === 'success' ? '耗时 ' + dur(r.duration_sec) + ' / ' + secs + ' 板块' : '') + '</td>' +
         '</tr>';
     }).join('');
   }
 
-  async function load() {
-    try {
-      var logs = await TC.req('/crawl/logs?limit=60');
-      paintRows(logs.runs);
-      var sched = await TC.req('/internal/sched').catch(function () { return null; });
-      paintSum(logs.summary24h, sched);
-      $('sub').textContent = '数据每 30 秒自动刷新 · 日志保留 7 天';
-    } catch (e) {
-      $('sub').textContent = '加载失败：' + (e && e.message ? e.message : '未知错误');
+  function monthsBack(n) {
+    var out = [], d = new Date();
+    d.setDate(1);
+    for (var i = 0; i < n; i++) {
+      out.push('' + d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2));
+      d.setMonth(d.getMonth() - 1);
     }
-    try {
-      var lv = await TC.req('/crawl/live');
-      paintLive(lv);
-    } catch (e) {
-      $('liveBox').innerHTML = '<div class="empty">实时进度获取失败：' + (e && e.message ? e.message : '') + '</div>';
-    }
+    return out;
   }
 
-  var u = TC.getUser();
-  if (u && u.role === 'admin') {
-    var cb = $('cleanup');
-    cb.style.display = '';
-    cb.addEventListener('click', async function () {
-      if (!confirm('删除 7 天前的抓取日志？')) return;
-      cb.disabled = true;
+  async function loadHistory() {
+    var ms = monthsBack(3), all = [];
+    for (var i = 0; i < ms.length; i++) {
       try {
-        var r = await TC.req('/crawl/logs/cleanup', { method: 'POST', body: { days: 7 } });
-        toast('已清理 ' + r.removed + ' 条，剩余 ' + r.remain + ' 条');
-        load();
-      } catch (e) {
-        toast('清理失败：' + (e && e.message ? e.message : ''));
-      }
-      cb.disabled = false;
+        var j = await jget('data/crawl-log/' + ms[i] + '.json?t=' + Date.now());
+        if (j && Array.isArray(j.runs)) all = all.concat(j.runs);
+      } catch (e) { /* 该月暂无日志 */ }
+    }
+    all.sort(function (a, b) {
+      return String(b.finished_at || b.started_at || '')
+        .localeCompare(String(a.finished_at || a.started_at || ''));
     });
+    paintRows(all.slice(0, 60));
+    var sched = null;
+    try { sched = await jget('data/sched.json?t=' + Date.now()); } catch (e) {}
+    paintSum(all, sched);
+    $('sub').textContent = '日志读仓库静态文件 · 每 5 分钟刷新 · 自动保留 3 个月 · 不消耗后端额度';
   }
 
-  $('reload').addEventListener('click', load);
-  load();
-  timer = setInterval(load, 30000);
+  async function loadLive() {
+    try {
+      var d = await jget(GH + '/actions/workflows/mobile-build.yml/runs?per_page=10');
+      var runs = (d.workflow_runs || []).slice().sort(function (a, b) { return b.id - a.id; });
+      var act = null, last = runs[0] || null;
+      for (var i = 0; i < runs.length; i++) {
+        var s = runs[i].status;
+        if (s === 'in_progress' || s === 'queued' || s === 'waiting') { act = runs[i]; break; }
+      }
+      var steps = null;
+      if (act) {
+        try {
+          var jb = await jget(GH + '/actions/runs/' + act.id + '/jobs');
+          steps = (jb.jobs && jb.jobs[0]) ? jb.jobs[0].steps : null;
+        } catch (e) {}
+      }
+      paintLive(act, steps, last);
+    } catch (e) {
+      $('liveBox').innerHTML = '<div class="empty">GitHub 运行状态暂时取不到（限流或网络问题），历史日志不受影响。</div>';
+    }
+  }
+
+  function start() {
+    loadHistory();
+    loadLive();
+    if (histTimer) clearInterval(histTimer);
+    if (liveTimer) clearInterval(liveTimer);
+    histTimer = setInterval(loadHistory, 300000);
+    liveTimer = setInterval(loadLive, 120000);
+  }
+
+  $('reload').addEventListener('click', function () { toast('已刷新'); start(); });
   document.addEventListener('visibilitychange', function () {
-    if (document.hidden) { clearInterval(timer); timer = null; }
-    else if (!timer) { load(); timer = setInterval(load, 30000); }
+    if (document.hidden) {
+      clearInterval(histTimer); clearInterval(liveTimer);
+      histTimer = liveTimer = null;
+    } else if (!histTimer) {
+      start();
+    }
   });
+  start();
 })();
 </script>
 <script>
