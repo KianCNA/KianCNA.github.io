@@ -1,13 +1,19 @@
 name: Push Notify
-# 2026-11-29 改造：不再跟随每轮抓取触发，改为固定 cron 每 30 分钟一次。
-# 原写法由 workflow_run 监听 4 个抓取工作流，一天触发 100+ 次；/internal/scan
-# 每次都要拉 4 家 data/history.json（单个几 MB），函数调用与出口流量叠加后把
-# CloudBase 免费版 3,000 资源点/月 在 3 天内烧光，全站接口变成 410。
-# 现在一天最多 48 次，扫描内部对「无新快照」的源直接跳过，不重复拉数据。
+# 2026-11-29 重构：扫描搬到 Actions 里执行，CloudBase 只负责「按订阅配置发送」。
+#
+# 原实现由 workflow_run 监听 4 个抓取工作流（一天 100+ 次），每次都在云函数里
+# 拉 4 家 data/history.json（单个几 MB）。函数调用 + 出口流量把免费版
+# 3,000 资源点/月 三天烧光，全站接口变成 410。
+#
+# 现在：
+#   1) 拉数据 / 比对 / 生成条目 → scripts/push_scan.py（Actions 流量免费不限量）
+#   2) 上次快照时间存 data/scan-state.json，随 commit 更新，不依赖数据库
+#   3) 只有确实有新快照才 POST /internal/notify，后端一次只收几百字节
+#   4) 每小时一轮：数据本身 30 分钟一轮，合并推送不影响时效，调用量减到 1/4
 
 on:
   schedule:
-    - cron: "12,42 * * * *"
+    - cron: "8 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -15,25 +21,36 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
-      - name: 触发增量扫描与推送
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 扫描增量并分发
+        env:
+          NOTIFY_SECRET: ${{ vars.NOTIFY_SECRET }}
+        run: python scripts/push_scan.py
+
+      - name: 提交扫描状态
+        if: always()
         run: |
-          URL="https://socialist-cow-d3glswv91d832ff2d-1252525450.ap-shanghai.app.tcloudbase.com/api/internal/scan"
-          echo "扫描时间 $(date -u +%FT%TZ)"
+          git config user.name "tariff-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -f data/scan-state.json ]; then echo "无状态文件，跳过"; exit 0; fi
+          git add data/scan-state.json
+          if git diff --cached --quiet; then echo "状态无变化"; exit 0; fi
+          git commit -q -m "scan state $(date -u +%FT%TZ)"
           for i in 1 2 3; do
-            out="$(curl -sS --max-time 150 -X POST "$URL" -H 'Content-Type: application/json' -d '{}' || true)"
-            echo "$out"
-            case "$out" in
-              *'"ok":true'*) echo "扫描完成"; exit 0 ;;
-              *410*) echo "::warning::后端服务不可用（410），跳过本轮"; exit 0 ;;
-            esac
-            echo "第 $i 次调用失败，10 秒后重试"
-            sleep 10
+            if git push origin HEAD:main; then echo "已推送"; exit 0; fi
+            echo "[warn] push 失败，对齐后重试 ($i/3)"
+            git pull --rebase -q origin main || true
+            sleep 5
           done
-          echo "::warning::扫描接口连续失败，本轮跳过（不影响抓取主流程）"
+          echo "::warning::scan-state 推送失败，不影响本轮推送结果"
