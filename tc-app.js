@@ -174,16 +174,41 @@ window.TC = (function () {
     var dot = btn.querySelector('.tcdot');
     var txt = btn.querySelector('.txt');
     var busy = false;
+    var busyTimer = null, cdTimer = null;
+
+    /* 2026-11-29：原来无条件 setInterval(poll, 20000)，页面开着就 180 次/小时打后端，
+       是 CloudBase 免费额度被写满的主要来源之一。改为：
+         抓取中 → 45 秒问一次
+         冷却期 → 前端自己倒计时，完全不请求（冷却结束再问一次）
+         空闲   → 一次都不问
+       CloudBase 额度耗尽返回 410 时直接显示「服务暂不可用」，不再无脑重试。 */
+    function stopTimers() {
+      if (busyTimer) { clearTimeout(busyTimer); busyTimer = null; }
+      if (cdTimer) { clearInterval(cdTimer); cdTimer = null; }
+    }
 
     function paint(st) {
+      stopTimers();
       busy = !!st.running;
       dot.className = 'tcdot' + (busy ? ' busy' : '');
       if (busy) {
         txt.textContent = '抓取中…（' + (st.active_run && st.active_run.name ? st.active_run.name : '进行中') + '）';
         btn.disabled = true;
+        busyTimer = setTimeout(poll, 45000);
       } else if (st.cooldown_remain > 0) {
-        txt.textContent = '冷却中 ' + st.cooldown_remain + 's';
+        var left = Number(st.cooldown_remain) || 0;
         btn.disabled = true;
+        var tick = function () {
+          if (left > 0) {
+            txt.textContent = '冷却中 ' + left + 's';
+            left--;
+          } else {
+            stopTimers();
+            poll();
+          }
+        };
+        tick();
+        cdTimer = setInterval(tick, 1000);
       } else {
         txt.textContent = '立即刷新';
         btn.disabled = false;
@@ -195,7 +220,15 @@ window.TC = (function () {
         var st = await req('/refresh/status');
         paint(st);
       } catch (e) {
-        txt.textContent = '状态获取失败';
+        stopTimers();
+        if (e && (e.status === 410 || e.status === 404 || e.status === 522 || e.status === 502)) {
+          txt.textContent = '服务暂不可用';
+          busy = false;
+          btn.disabled = true;
+        } else {
+          txt.textContent = '状态获取失败';
+          busyTimer = setTimeout(poll, 60000);
+        }
       }
     }
 
@@ -214,7 +247,6 @@ window.TC = (function () {
     });
 
     poll();
-    setInterval(poll, 20000);
   }
 
   return {
