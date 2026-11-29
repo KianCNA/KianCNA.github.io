@@ -1,13 +1,13 @@
 name: Push Notify
+# 2026-11-29 改造：不再跟随每轮抓取触发，改为固定 cron 每 30 分钟一次。
+# 原写法由 workflow_run 监听 4 个抓取工作流，一天触发 100+ 次；/internal/scan
+# 每次都要拉 4 家 data/history.json（单个几 MB），函数调用与出口流量叠加后把
+# CloudBase 免费版 3,000 资源点/月 在 3 天内烧光，全站接口变成 410。
+# 现在一天最多 48 次，扫描内部对「无新快照」的源直接跳过，不重复拉数据。
 
 on:
-  workflow_run:
-    workflows:
-      - "Mobile Fetch & Build"
-      - "Unicom Fetch & Build"
-      - "Telecom Fetch & Build"
-      - "GB Fetch & Build"
-    types: [completed]
+  schedule:
+    - cron: "12,42 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -19,18 +19,19 @@ permissions:
 
 jobs:
   scan:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - name: 触发增量扫描与推送
         run: |
           URL="https://socialist-cow-d3glswv91d832ff2d-1252525450.ap-shanghai.app.tcloudbase.com/api/internal/scan"
+          echo "扫描时间 $(date -u +%FT%TZ)"
           for i in 1 2 3; do
             out="$(curl -sS --max-time 150 -X POST "$URL" -H 'Content-Type: application/json' -d '{}' || true)"
             echo "$out"
             case "$out" in
               *'"ok":true'*) echo "扫描完成"; exit 0 ;;
+              *410*) echo "::warning::后端服务不可用（410），跳过本轮"; exit 0 ;;
             esac
             echo "第 $i 次调用失败，10 秒后重试"
             sleep 10
