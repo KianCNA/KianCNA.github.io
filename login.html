@@ -90,6 +90,12 @@
       location.replace('index.html');
     } catch (e) {
       setMsg('');
+      var st = e && e.status;
+      if (st === 410 || st === 502 || st === 522 || st === 404 || !st) {
+        msg.className = 'msg';
+        msg.innerHTML = '后端服务暂不可用（云开发免费额度本月已用尽，12 月 1 日自动恢复）。' +
+          '<br><a href="index.html" style="color:var(--ac)">先只读浏览资费数据 →</a>';
+      }
       initForm();
     }
   })();
@@ -119,7 +125,14 @@
       setMsg('登录成功，正在进入…', true);
       location.replace('index.html');
     } catch (e) {
-      setMsg(e.message || '登录失败');
+      var st = e && e.status;
+      if (st === 410 || st === 502 || st === 522 || st === 404 || !st) {
+        msg.className = 'msg';
+        msg.innerHTML = '后端服务暂不可用（云开发免费额度本月已用尽，12 月 1 日自动恢复）。' +
+          '<br><a href="index.html" style="color:var(--ac)">先只读浏览资费数据 →</a>';
+      } else {
+        setMsg(e.message || '登录失败');
+      }
       go.disabled = false; go.textContent = '登 录';
       $('p').select();
     }

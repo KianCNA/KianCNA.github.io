@@ -3,14 +3,48 @@
 <head>
 <script src="tc-app.js"></script>
 <script>
-/* ===== 登录守卫（2026-11-26 新增）=====
-   入口先过登录页：无 token 立即跳 login.html；有 token 后台校验，失效则回登录页。 */
+/* ===== 登录守卫（2026-11-26 新增，2026-11-29 加降级）=====
+   正常情况：无 token 跳登录页，有 token 后台校验，失效回登录页。
+   降级：后端整体不可用（如云开发免费额度耗尽返回 410）时放行只读浏览，
+   否则一次后端故障就会让整站打不开——资费数据本身是公开的，
+   登录只用于推送配置等写操作。 */
 (function(){
   try{
-    if(!window.TC || !TC.getToken()){ location.replace('login.html'); return; }
+    if(!window.TC) return;
     var mount = function(){ try{ TC.mountBar(); }catch(e){} };
-    if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', mount); } else { mount(); }
-    TC.req('/me').catch(function(e){ if(e && e.status === 401){ location.replace('login.html'); } });
+    function mountLater(){
+      if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', mount); } else { mount(); }
+    }
+    function degrade(){
+      // 后端不可用：不锁站，顶部给一条提示，操作类按钮自然会失败
+      try{
+        var bar = document.createElement('div');
+        bar.id = 'tc-degraded-bar';
+        bar.textContent = '后端服务暂不可用（云开发免费额度本月已用尽，12 月 1 日自动恢复）。当前为只读浏览，推送配置与刷新暂时不可用。';
+        bar.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:2147483000;background:#b06f00;color:#fff;' +
+          'font:600 13px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;' +
+          'padding:8px 14px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.2)';
+        document.documentElement.style.paddingTop = '0';
+        (document.body || document.documentElement).appendChild(bar);
+      }catch(e){}
+    }
+    if(!TC.getToken()){
+      // 无 token：先问一次后端。401 说明服务在线→按原逻辑去登录；其他错误→降级放行。
+      TC.req('/me').then(function(){
+        location.replace('login.html');
+      }).catch(function(e){
+        var s = e && e.status;
+        if(s === 401){ location.replace('login.html'); return; }
+        degrade();
+      });
+      return;
+    }
+    mountLater();
+    TC.req('/me').catch(function(e){
+      var s = e && e.status;
+      if(s === 401){ location.replace('login.html'); return; }
+      if(s === 410 || s === 502 || s === 522 || s === 404 || !s){ degrade(); }
+    });
   }catch(e){}
 })();
 </script>
