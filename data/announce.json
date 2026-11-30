@@ -1,7 +1,17 @@
 {
- "updated": "2026-11-30 14:41",
+ "updated": "2026-11-30 15:03",
  "count": 176,
  "items": [
+  {
+   "id": "56304",
+   "prov": "shanxi",
+   "prov_name": "山西",
+   "title": "关于12580部分产品资费下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56304.html",
+   "status": "on"
+  },
   {
    "id": "56303",
    "prov": "shanghai",
@@ -913,16 +923,6 @@
    "status": "on"
   },
   {
-   "id": "56069",
-   "prov": "shanxi",
-   "prov_name": "山西",
-   "title": "吕梁分公司2026年第5批自控厅委托加盟合作伙伴评估引入结果公示",
-   "date": "2026-10-29",
-   "summary": "中国移动通信集团山西有限公司【吕梁】分公司（以下简称：【吕梁】移动）2026年第5批自控厅委托加盟合作伙伴评估引入项目（项目编号：LL202605）已按照相关规",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56069.html",
-   "status": "on"
-  },
-  {
    "id": "56065",
    "prov": "jilin",
    "prov_name": "吉林",
@@ -1791,10 +1791,10 @@
   {
    "section": "shanxi",
    "name": "山西",
-   "count": 44,
-   "active": 44,
+   "count": 45,
+   "active": 45,
    "removed": 0,
-   "updated": "2026-11-23 11:46"
+   "updated": "2026-11-30 15:03"
   },
   {
    "section": "neimenggu",
