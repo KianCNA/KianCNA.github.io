@@ -1,7 +1,57 @@
 {
- "updated": "2026-11-30 16:44",
+ "updated": "2026-11-30 17:17",
  "count": 176,
  "items": [
+  {
+   "id": "56322",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于2G网络升级及WAP封顶套餐调整的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户： 为积极响应国家“网络强国”战略，落实工业和信息化部关于加快2G网络升级的工作要求，我公司正有序推进2G网络升级工作。除部分应急民生类保障场景外，本",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56322.html",
+   "status": "on"
+  },
+  {
+   "id": "56317",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于车主秘书随心行促销包等会员产品业务下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户： 因业务优化调整，自2026年12月31日24时起，我司车主秘书随心行促销包等会员产品将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56317.html",
+   "status": "on"
+  },
+  {
+   "id": "56316",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于部分业务下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户： 因业务调整，我公司计划于2026年12月31日前将附件中资费、产品等做下线处理，具体详见附件。相关资费、产品下线完成后，对存量客户将不再提供服务，",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56316.html",
+   "status": "on"
+  },
+  {
+   "id": "56312",
+   "prov": "fujian",
+   "prov_name": "福建",
+   "title": "关于Apple Music随心听会员等业务下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户您好： 因业务调整，我公司将于2027年1月1日0时起停止部分“Apple Music随心听会员、Plus会员（2026年新春版）”等业务的服务，具体",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56312.html",
+   "status": "on"
+  },
+  {
+   "id": "56311",
+   "prov": "fujian",
+   "prov_name": "福建",
+   "title": "关于部分咪咕音乐、咪咕游戏业务下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户您好： 因业务调整，我公司将于2027年1月1日0时起停止部分咪咕音乐、咪咕游戏业务的服务，具体业务点击查看。系统将自动为已订购以上26个业务的客户进",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56311.html",
+   "status": "on"
+  },
   {
    "id": "56310",
    "prov": "anhui",
@@ -110,6 +160,26 @@
    "date": "2026-11-30",
    "summary": "尊敬的中国移动客户： 由衷感谢您一直以来的关注与支持！ 因业务调整，我公司将于2026年12月31日0时起停止19元福小号基础包（虚拟号）业务的服务。系统将自动",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56300.html",
+   "status": "on"
+  },
+  {
+   "id": "56321",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2026年12月8日系统升级公告",
+   "date": "2026-11-27",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月8日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网业务的正",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56321.html",
+   "status": "on"
+  },
+  {
+   "id": "56320",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2026年12月4日系统升级公告",
+   "date": "2026-11-27",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月4日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联网",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56320.html",
    "status": "on"
   },
   {
@@ -383,16 +453,6 @@
    "status": "on"
   },
   {
-   "id": "56266",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于12580部分产品资费下线的公告",
-   "date": "2026-11-24",
-   "summary": "尊敬的客户： 因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件清单里",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56266.html",
-   "status": "on"
-  },
-  {
    "id": "56265",
    "prov": "heilongjiang",
    "prov_name": "黑龙江",
@@ -460,16 +520,6 @@
    "date": "2026-11-24",
    "summary": "尊敬的客户： 2026年11月27日00:00至06:00，上海移动为进一步提升语音网络能力与服务质量，将对网间紧急特服（119、120）话务路由进行优化。期间",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56257.html",
-   "status": "on"
-  },
-  {
-   "id": "56287",
-   "prov": "fujian",
-   "prov_name": "福建",
-   "title": "关于12580部分产品资费下线的公告",
-   "date": "2026-11-23",
-   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56287.html",
    "status": "on"
   },
   {
@@ -603,16 +653,6 @@
    "status": "on"
   },
   {
-   "id": "56239",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年11月27日系统升级公告",
-   "date": "2026-11-20",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年11月27日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、上网、互联网电",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56239.html",
-   "status": "on"
-  },
-  {
    "id": "56238",
    "prov": "shandong",
    "prov_name": "山东",
@@ -673,26 +713,6 @@
    "status": "on"
   },
   {
-   "id": "56210",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于副卡开通余额（含营销返款）转移功能的公告",
-   "date": "2026-11-20",
-   "summary": "尊敬的客户： 为进一步提升副卡客户使用体验，满足副卡用户资金使用便利需求，我司拟为部分副卡用户同步开通余额（含营销返款）转移功能。相关事项公告如下： 一、调整范",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56210.html",
-   "status": "on"
-  },
-  {
-   "id": "56207",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "和教育业务若干资费套餐停售和下线的公告",
-   "date": "2026-11-20",
-   "summary": "尊敬的客户： 为进一步简化资费结构，为您提供更优质的资费服务，大有百科等54个业务资费套餐于2026年11月30日停售，停售期间不能新增办理，存量用户不受影响；",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56207.html",
-   "status": "on"
-  },
-  {
    "id": "56194",
    "prov": "hubei",
    "prov_name": "湖北",
@@ -720,16 +740,6 @@
    "date": "2026-11-19",
    "summary": "尊敬的客户： 为提供更加优质、便捷的服务，合肥移动在全市设立VIP售后服务中心，VIP售后服务中心提供开户、销户、业务订购、业务退订、解约等综合业务服务。首批V",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56228.html",
-   "status": "on"
-  },
-  {
-   "id": "56206",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年11月26日系统升级公告",
-   "date": "2026-11-19",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年11月26日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56206.html",
    "status": "on"
   },
   {
@@ -850,16 +860,6 @@
    "date": "2026-11-09",
    "summary": "尊敬的中国移动湖北公司客户： 为了给您提供更优质的Token服务，中国移动计划于2026年11月11日起有序关停算力豆产品，并于2026年12月11日前完成迁移",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56156.html",
-   "status": "on"
-  },
-  {
-   "id": "56140",
-   "prov": "fujian",
-   "prov_name": "福建",
-   "title": "关于安防业务四档产品包下线的公告",
-   "date": "2026-11-09",
-   "summary": "尊敬的客户您好： 因业务调整，我司将于2026年12月1日0时起停止以下四档安防产品包的服务（详见下表），系统将自动为已订购相关产品包的客户进行退订，退订后不再",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56140.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4336,
-   "active": 4336,
+   "count": 4343,
+   "active": 4343,
    "removed": 0,
-   "updated": "2026-11-30 00:37"
+   "updated": "2026-11-30 17:17"
   },
   {
    "section": "zhejiang",
@@ -1863,10 +1863,10 @@
   {
    "section": "fujian",
    "name": "福建",
-   "count": 65,
-   "active": 65,
+   "count": 67,
+   "active": 67,
    "removed": 0,
-   "updated": "2026-11-30 00:37"
+   "updated": "2026-11-30 17:17"
   },
   {
    "section": "jiangxi",
