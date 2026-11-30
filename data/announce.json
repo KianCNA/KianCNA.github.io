@@ -1,7 +1,17 @@
 {
- "updated": "2026-11-30 15:03",
+ "updated": "2026-11-30 15:50",
  "count": 176,
  "items": [
+  {
+   "id": "56305",
+   "prov": "henan",
+   "prov_name": "河南",
+   "title": "关于部分资费套内流量扩容的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户： 您好！为回馈广大客户，河南移动现对部分老版资费套餐进行流量扩容，2026年12月1日开始生效。具体优化资费列表及流量扩容规则详见附件。 扩容资费列",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_56305.html",
+   "status": "on"
+  },
   {
    "id": "56304",
    "prov": "shanxi",
@@ -1243,16 +1253,6 @@
    "status": "on"
   },
   {
-   "id": "54577",
-   "prov": "henan",
-   "prov_name": "河南",
-   "title": "关于个人信息保护负责人联系方式的公告",
-   "date": "2026-03-03",
-   "summary": "尊敬的客户： 为更好地保护您的个人信息安全，根据国家相关法律法规的要求，我公司已设立个人信息保护负责人，负责监督和管理本公司个人信息保护相关工作。如您对本公司个",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_54577.html",
-   "status": "on"
-  },
-  {
    "id": "54543",
    "prov": "jiangxi",
    "prov_name": "江西",
@@ -1887,10 +1887,10 @@
   {
    "section": "henan",
    "name": "河南",
-   "count": 67,
-   "active": 67,
+   "count": 68,
+   "active": 68,
    "removed": 0,
-   "updated": "2026-11-23 11:46"
+   "updated": "2026-11-30 15:50"
   },
   {
    "section": "hubei",
