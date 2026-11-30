@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-23 16:19",
- "count": 392,
+ "updated": "2026-11-30 16:11",
+ "count": 393,
  "items": [
+  {
+   "id": "56306",
+   "title": "关于12580部分产品资费下线的公告",
+   "date": "2026-11-30",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56306.html",
+   "status": "on",
+   "first_seen": "2026-11-30 16:11",
+   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件清单里的业务资费产品的用户，在本次下线的相关资费产品停止服务时，将为您自动办理退",
+   "content": "尊敬的客户，您好：<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;已订购附件清单里的业务资费产品的用户，在本次下线的相关资费产品停止服务时，将为您自动办理退订，无需您手动操作。在产品资费下线后，相关服务将不再提供，亦不再收取相应费用。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;本次调整仅涉及附件清单里的业务资费，不影响用户号码的正常使用及其他已订购业务。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;您也可以提前通过以下方式自行退订：打开“中国移动”APP，进入“已订业务”退订，或者拨打10086客服进行退订。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;由此给您带来的不便，敬请谅解，感谢您的理解与支持。如有疑问，可致电10086咨询。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;特此公告。<br>\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;附件：<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261130/202611301408220458am.xlsx\" target=\"_blank\" download=\"2026年12月12580部分产品资费下线的清单.xlsx\">2026年12月12580部分产品资费下线的清单.xlsx</a><br>\n<div style=\"text-align:right\"><br>\n</div><div style=\"text-align:right\">中国移动通信集团安徽有限公司</div><div style=\"text-align:right\">2026年11月30日</div><br>",
+   "attachments": [
+    {
+     "name": "2026年12月12580部分产品资费下线的清单.xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261130/202611301408220458am.xlsx"
+    }
+   ]
+  },
   {
    "id": "56252",
    "title": "关于算力豆产品向MobileAI产品迁移的公告",
@@ -3208,6 +3224,6 @@
  ],
  "section": "anhui",
  "name": "安徽",
- "active": 392,
+ "active": 393,
  "removed": 0
 }

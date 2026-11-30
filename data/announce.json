@@ -1,7 +1,27 @@
 {
- "updated": "2026-11-30 15:50",
+ "updated": "2026-11-30 16:11",
  "count": 176,
  "items": [
+  {
+   "id": "56307",
+   "prov": "ningxia",
+   "prov_name": "宁夏",
+   "title": "关于宁夏公众WLAN业务下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的用户：您好！因业务发展调整，自2026年12月31日24时起宁夏区内中国移动CMCC和CMCC-WEB网络将停止服务，已订购相关业务将自停服日统一终止，不",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nx/index_951_951_detail_56307.html",
+   "status": "on"
+  },
+  {
+   "id": "56306",
+   "prov": "anhui",
+   "prov_name": "安徽",
+   "title": "关于12580部分产品资费下线的公告",
+   "date": "2026-11-30",
+   "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月28日24时起，我司12580部分产品资费将下线并停止提供服务，具体下线资费清单请见公告附件。 已订购附件",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56306.html",
+   "status": "on"
+  },
   {
    "id": "56305",
    "prov": "henan",
@@ -873,16 +893,6 @@
    "status": "on"
   },
   {
-   "id": "56113",
-   "prov": "anhui",
-   "prov_name": "安徽",
-   "title": "关于更新六安移动VIP售后服务中心的公示",
-   "date": "2026-11-02",
-   "summary": "尊敬的客户： 为提供更加优质、便捷的服务，六安移动在全市各区县设立VIP售后服务中心，VIP售后服务中心提供开户、销户、业务订购、业务退订、套餐变更、解约等综合",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ah/index_551_551_detail_56113.html",
-   "status": "on"
-  },
-  {
    "id": "56110",
    "prov": "tianjin",
    "prov_name": "天津",
@@ -1523,16 +1533,6 @@
    "status": "on"
   },
   {
-   "id": "48798",
-   "prov": "ningxia",
-   "prov_name": "宁夏",
-   "title": "关于公布清理拖欠民营企业和中小企业账款、整治拖欠农民工工资问题信访举报联系方式的公告",
-   "date": "2024-01-30",
-   "summary": "为进一步做好中国移动宁夏公司清理拖欠民营企业和中小企业账款、整治拖欠农民工工资等专项工作，现公布有关信访举报联系方式： 一、受理范围：中国移动宁夏公司所属单位因",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/nx/index_951_951_detail_48798.html",
-   "status": "on"
-  },
-  {
    "id": "44955",
    "prov": "xizang",
    "prov_name": "西藏",
@@ -1855,10 +1855,10 @@
   {
    "section": "anhui",
    "name": "安徽",
-   "count": 392,
-   "active": 392,
+   "count": 393,
+   "active": 393,
    "removed": 0,
-   "updated": "2026-11-23 16:19"
+   "updated": "2026-11-30 16:11"
   },
   {
    "section": "fujian",
@@ -1999,10 +1999,10 @@
   {
    "section": "ningxia",
    "name": "宁夏",
-   "count": 60,
-   "active": 60,
+   "count": 61,
+   "active": 61,
    "removed": 0,
-   "updated": "2026-11-24 18:38"
+   "updated": "2026-11-30 16:11"
   },
   {
    "section": "xinjiang",
