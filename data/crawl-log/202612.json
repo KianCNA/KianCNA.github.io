@@ -22,6 +22,17 @@
       "sections": 32,
       "items": 46074,
       "status": "success"
+    },
+    {
+      "run_id": "46554594882",
+      "mode": "full",
+      "trigger": "cron",
+      "started_at": "2026-12-01T01:36:14Z",
+      "finished_at": "2026-12-01T02:02:08Z",
+      "duration_sec": 1554,
+      "sections": 32,
+      "items": 46110,
+      "status": "success"
     }
   ]
 }
