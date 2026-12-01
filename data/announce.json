@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-01 17:08",
+ "updated": "2026-12-01 17:40",
  "count": 176,
  "items": [
+  {
+   "id": "56329",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于动感地带原神包等12款权益产品停服的公告",
+   "date": "2026-12-01",
+   "summary": "尊敬的客户，您好： 因我司业务调整，2026年12月31日24时起，动感地带原神包等12款权益产品将停止提供服务，已订购相关业务将自停服日统一终止，不再产生订购",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56329.html",
+   "status": "on"
+  },
+  {
+   "id": "56328",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于部分权益产品停服的公告",
+   "date": "2026-12-01",
+   "summary": "尊敬的客户，您好： 因业务发展调整，2026年12月31日24时起，我司部分权益产品将停止提供服务，已订购相关业务将自停服日统一终止，不再产生订购关系，不再产生",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56328.html",
+   "status": "on"
+  },
   {
    "id": "56327",
    "prov": "shanghai",
@@ -640,26 +660,6 @@
    "date": "2026-11-20",
    "summary": "尊敬的客户： 您好！ 为了给您提供更加优质便捷的服务，中国移动通信集团北京有限公司定于 2026年 11 月 24 日 23 时至 11 月 25 日 7 时进",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/bj/index_100_100_detail_56254.html",
-   "status": "on"
-  },
-  {
-   "id": "56242",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于公众WLAN业务下线的公示",
-   "date": "2026-11-20",
-   "summary": "因业务发展调整，2027年01月01日零时起湖南省内中国移动CMCC和CMCC-WEB网络将停止服务，已订购相关业务将自停服日统一终止，不再产生订购关系，不再产",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56242.html",
-   "status": "on"
-  },
-  {
-   "id": "56241",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于为全省应急工作人员开通北斗短信应急通信服务的公告",
-   "date": "2026-11-20",
-   "summary": "尊敬的客户： 当前正值汛期，为响应湖南省防汛备汛工作部署，进一步提升全省应急场景应急通信保障能力，全力保障省内防灾减灾、应急救援工作有序开展。针对全省应急工作人",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56241.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 70,
-   "active": 70,
+   "count": 72,
+   "active": 72,
    "removed": 0,
-   "updated": "2026-11-27 16:05"
+   "updated": "2026-12-01 17:40"
   },
   {
    "section": "guangdong",
