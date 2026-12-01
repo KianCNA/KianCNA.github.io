@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-01 16:08",
+ "updated": "2026-12-01 16:39",
  "count": 176,
  "items": [
+  {
+   "id": "56327",
+   "prov": "shanghai",
+   "prov_name": "上海",
+   "title": "特服号码割接公告",
+   "date": "2026-12-01",
+   "summary": "尊敬的客户： 2026年12月4日00:00至06:00，上海移动为进一步提升语音网络能力与服务质量，将对网间紧急特服（110）话务路由进行优化。期间部分网间通",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56327.html",
+   "status": "on"
+  },
   {
    "id": "56325",
    "prov": "heilongjiang",
@@ -10,6 +20,16 @@
    "date": "2026-12-01",
    "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月1日、3日、4日00:00至05:00期间对哈尔滨、牡丹江、佳木斯、黑河、七台河和大兴",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56325.html",
+   "status": "on"
+  },
+  {
+   "id": "56324",
+   "prov": "shanghai",
+   "prov_name": "上海",
+   "title": "特服号码割接公告",
+   "date": "2026-12-01",
+   "summary": "尊敬的客户： 2026年12月4日00:00至06:00，上海移动为进一步提升语音网络能力与服务质量，将对网间紧急特服（110）话务路由进行优化。期间部分网间通",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56324.html",
    "status": "on"
   },
   {
@@ -533,16 +553,6 @@
    "status": "on"
   },
   {
-   "id": "56257",
-   "prov": "shanghai",
-   "prov_name": "上海",
-   "title": "特服号码割接公告",
-   "date": "2026-11-24",
-   "summary": "尊敬的客户： 2026年11月27日00:00至06:00，上海移动为进一步提升语音网络能力与服务质量，将对网间紧急特服（119、120）话务路由进行优化。期间",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56257.html",
-   "status": "on"
-  },
-  {
    "id": "56280",
    "prov": "guangxi",
    "prov_name": "广西",
@@ -620,16 +630,6 @@
    "date": "2026-11-23",
    "summary": "中国移动通信集团河北有限公司衡水分公司拟对市区北沼委托加盟店进行公开招募经营人，欢迎供应商报名参加。现就该项目的有关事项公告如下： 一、采购说明 1、采购范围：",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/he/index_311_311_detail_56244.html",
-   "status": "on"
-  },
-  {
-   "id": "56243",
-   "prov": "shanghai",
-   "prov_name": "上海",
-   "title": "业务系统升级公告",
-   "date": "2026-11-21",
-   "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年11月21日23:00至11月22日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56243.html",
    "status": "on"
   },
   {
@@ -1831,10 +1831,10 @@
   {
    "section": "shanghai",
    "name": "上海",
-   "count": 202,
-   "active": 202,
+   "count": 204,
+   "active": 204,
    "removed": 0,
-   "updated": "2026-11-30 10:32"
+   "updated": "2026-12-01 16:39"
   },
   {
    "section": "jiangsu",
@@ -1863,10 +1863,10 @@
   {
    "section": "fujian",
    "name": "福建",
-   "count": 67,
-   "active": 67,
+   "count": 68,
+   "active": 68,
    "removed": 0,
-   "updated": "2026-11-30 17:17"
+   "updated": "2026-12-01 16:39"
   },
   {
    "section": "jiangxi",
