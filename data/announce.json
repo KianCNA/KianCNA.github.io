@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-02 17:08",
+ "updated": "2026-12-02 17:39",
  "count": 176,
  "items": [
+  {
+   "id": "56342",
+   "prov": "henan",
+   "prov_name": "河南",
+   "title": "河南移动2024至2026年通信基站电磁辐射环境监测信息公示",
+   "date": "2026-12-02",
+   "summary": "依据《关于转发通信基站环境保护工作备忘录的通知》（豫环文【2018】72号）规定。2024至2026年，河南移动安阳、鹤壁、济源、焦作、开封、洛阳、漯河、南阳、",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_56342.html",
+   "status": "on"
+  },
   {
    "id": "56341",
    "prov": "neimenggu",
@@ -1223,16 +1233,6 @@
    "status": "on"
   },
   {
-   "id": "54818",
-   "prov": "henan",
-   "prov_name": "河南",
-   "title": "关于清欠投诉举报方式的公告",
-   "date": "2026-04-14",
-   "summary": "为做好清理拖欠中小企业账款工作，现公布清欠投诉举报方式： 一、受理范围： 中国移动通信集团河南有限公司及其所属单位发生的拖欠中小企业账款问题； 二、受理时间： ",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/ha/index_371_371_detail_54818.html",
-   "status": "on"
-  },
-  {
    "id": "54702",
    "prov": "jilin",
    "prov_name": "吉林",
@@ -1887,10 +1887,10 @@
   {
    "section": "henan",
    "name": "河南",
-   "count": 68,
-   "active": 68,
+   "count": 69,
+   "active": 69,
    "removed": 0,
-   "updated": "2026-11-30 15:50"
+   "updated": "2026-12-02 17:39"
   },
   {
    "section": "hubei",
