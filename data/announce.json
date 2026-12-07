@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-07 14:59",
+ "updated": "2026-12-07 15:49",
  "count": 176,
  "items": [
+  {
+   "id": "56365",
+   "prov": "heilongjiang",
+   "prov_name": "黑龙江",
+   "title": "关于黑龙江移动系统升级优化的公告（2026-12）",
+   "date": "2026-12-07",
+   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司将于2026年12月9日23:00至2026年12月10日07:00期间进行系统升级，期间将暂停（影响或部",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56365.html",
+   "status": "on"
+  },
   {
    "id": "56364",
    "prov": "jilin",
@@ -600,16 +610,6 @@
    "date": "2026-11-26",
    "summary": "尊敬的用户，您好！因业务发展调整，2026年12月31日24时起福建省内中国移动CMCC、CMCC-WEB、CMCC-FJ、CMCC-EDU网络将停止服务，已订",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/fj/index_591_591_detail_56216.html",
-   "status": "on"
-  },
-  {
-   "id": "56275",
-   "prov": "heilongjiang",
-   "prov_name": "黑龙江",
-   "title": "关于黑龙江移动系统升级优化的公告（2026-11）",
-   "date": "2026-11-25",
-   "summary": "尊敬的客户： 您好！为了向您提供更为优质的服务，我公司于2026年12月3日、5日、8日、10日、16日、18日、23日、25日、30日凌晨00:00至05:0",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56275.html",
    "status": "on"
   },
   {
@@ -1823,10 +1823,10 @@
   {
    "section": "heilongjiang",
    "name": "黑龙江",
-   "count": 119,
-   "active": 119,
+   "count": 120,
+   "active": 120,
    "removed": 0,
-   "updated": "2026-12-03 16:10"
+   "updated": "2026-12-07 15:49"
   },
   {
    "section": "shanghai",
