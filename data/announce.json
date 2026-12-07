@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-07 15:49",
+ "updated": "2026-12-07 16:17",
  "count": 176,
  "items": [
+  {
+   "id": "56366",
+   "prov": "hubei",
+   "prov_name": "湖北",
+   "title": "湖北移动系统升级公告",
+   "date": "2026-12-07",
+   "summary": "尊敬的中国移动湖北公司客户： 为向客户提供更优质的服务，湖北移动将于2026年12月8日22：30至12月9日07：30进行网络系统升级工作。在此期间，将影响客",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56366.html",
+   "status": "on"
+  },
   {
    "id": "56365",
    "prov": "heilongjiang",
@@ -1013,16 +1023,6 @@
    "status": "on"
   },
   {
-   "id": "56042",
-   "prov": "hubei",
-   "prov_name": "湖北",
-   "title": "湖北移动系统升级公告",
-   "date": "2026-10-21",
-   "summary": "尊敬的中国移动湖北公司客户： 为向客户提供更优质的服务，湖北移动将于2026年10月22日22：30至10月23日07：30进行网络系统升级工作。在此期间，将影",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56042.html",
-   "status": "on"
-  },
-  {
    "id": "56022",
    "prov": "zhejiang",
    "prov_name": "浙江",
@@ -1895,10 +1895,10 @@
   {
    "section": "hubei",
    "name": "湖北",
-   "count": 1328,
-   "active": 1328,
+   "count": 1329,
+   "active": 1329,
    "removed": 0,
-   "updated": "2026-11-20 01:44"
+   "updated": "2026-12-07 16:17"
   },
   {
    "section": "hunan",
