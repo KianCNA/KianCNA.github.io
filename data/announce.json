@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-10 12:16",
+ "updated": "2026-12-10 15:12",
  "count": 176,
  "items": [
+  {
+   "id": "56421",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于校园存费类活动互斥业务清单的公告",
+   "date": "2026-12-10",
+   "summary": "尊敬的用户，您好： 为进一步保障校园用户合法权益，活动公示已明确活动适用范围、办理条件。现就本次校园存费类活动的业务互斥限制予以详细说明，请您在订购前仔细阅读以",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56421.html",
+   "status": "on"
+  },
   {
    "id": "56420",
    "prov": "hubei",
    "prov_name": "湖北",
    "title": "中国移动5G网络七期湖北无线网基站设备安装二阶段工程_襄阳分公司基站电磁环境检测结果公开",
    "date": "2026-12-10",
-   "summary": "",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56420.html",
    "status": "on"
   },
@@ -18,7 +28,7 @@
    "prov_name": "湖北",
    "title": "中国移动5G网络七期湖北无线网基站设备安装一阶段工程_襄阳分公司基站电磁环境检测结果公开",
    "date": "2026-12-10",
-   "summary": "",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56419.html",
    "status": "on"
   },
@@ -28,7 +38,7 @@
    "prov_name": "湖北",
    "title": "2025年中国移动5G网络湖北700MHz无线网基站设备安装二阶段工程_襄阳分公司基站电磁环境检测结果公开",
    "date": "2026-12-10",
-   "summary": "",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56418.html",
    "status": "on"
   },
@@ -38,7 +48,7 @@
    "prov_name": "湖北",
    "title": "2025年中国移动5G网络湖北700MHz无线网基站设备安装一阶段工程_襄阳分公司基站电磁环境检测结果公开",
    "date": "2026-12-10",
-   "summary": "",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56417.html",
    "status": "on"
   },
@@ -460,16 +470,6 @@
    "date": "2026-12-01",
    "summary": "尊敬的客户，您好： 因业务优化调整，自2026年12月31日24时起，我司椰岛换电月包（科达）产品资费将下线并停止提供服务。 已订购椰岛换电月包（科达）业务资费",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hi/index_898_898_detail_56375.html",
-   "status": "on"
-  },
-  {
-   "id": "56329",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于动感地带原神包等12款权益产品停服的公告",
-   "date": "2026-12-01",
-   "summary": "尊敬的客户，您好： 因我司业务调整，2026年12月31日24时起，动感地带原神包等12款权益产品将停止提供服务，已订购相关业务将自停服日统一终止，不再产生订购",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56329.html",
    "status": "on"
   },
   {
@@ -1898,15 +1898,15 @@
    "count": 1361,
    "active": 1361,
    "removed": 0,
-   "updated": "2026-12-10 12:16"
+   "updated": "2026-12-10 15:12"
   },
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 77,
-   "active": 77,
+   "count": 78,
+   "active": 78,
    "removed": 0,
-   "updated": "2026-12-10 12:16"
+   "updated": "2026-12-10 15:12"
   },
   {
    "section": "guangdong",
