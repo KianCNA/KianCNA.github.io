@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-14 16:56",
+ "updated": "2026-12-14 17:30",
  "count": 176,
  "items": [
+  {
+   "id": "56452",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于2027年一季度任我选产品多订多折活动的公告",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 为回馈广大客户长期以来的支持与信赖，自2027年1月1日至2027年3月31日面向新增订购及续订任我选会员15元优享版、任我选会员20元产品的客户",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56452.html",
+   "status": "on"
+  },
   {
    "id": "56451",
    "prov": "hunan",
@@ -290,16 +300,6 @@
    "date": "2026-12-09",
    "summary": "本项目由中国移动通信集团内蒙古有限公司包头分公司组织实施。包头分公司现启动昆区等5处自有房屋引商项目招募工作，自治区范围内符合资格要求的意向合作商均可报名参与竞",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56381.html",
-   "status": "on"
-  },
-  {
-   "id": "56398",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "流量月包（2022版）-10元1GB等29款业务停售公告",
-   "date": "2026-12-08",
-   "summary": "尊敬的客户： 为进一步简化资费结构，为您提供更优质的服务，我公司将从2026年12月20日起，停止销售 流量月包（2022版）-10元1GB等29款业务。详情请",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56398.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4356,
-   "active": 4356,
+   "count": 4357,
+   "active": 4357,
    "removed": 0,
-   "updated": "2026-12-11 17:27"
+   "updated": "2026-12-14 17:30"
   },
   {
    "section": "zhejiang",
