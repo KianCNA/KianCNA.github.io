@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-10 15:12",
- "count": 1361,
+ "updated": "2026-12-14 15:32",
+ "count": 1362,
  "items": [
+  {
+   "id": "56440",
+   "title": "湖北移动黄冈分公司2024年湖北无线网网络优化第三批工程基站电磁环境检测结果公开",
+   "date": "2026-12-14",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hb/index_270_270_detail_56440.html",
+   "status": "on",
+   "first_seen": "2026-12-14 15:31",
+   "summary": "尊敬的中国移动湖北公司客户： 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续将定期滚动更新。 检测结果信息见附件。 附件、2024年湖北无线网网络优化第三",
+   "content": "<p style=\"text-align:left;background:rgb(255, 255, 255)\"></p>\n<p style=\"background:rgb(255, 255, 255)\"></p>\n<p style=\"background:rgb(255, 255, 255)\">尊敬的中国移动湖北公司客户：</p>\n<p style=\"background:rgb(255, 255, 255)\">&nbsp; &nbsp; &nbsp; &nbsp; 按照基站环境保护相关要求，现将我公司截至2026年10月15日已完成的通信基站电磁辐射环境监测结果予以公开（此前已公开的除外），后续将定期滚动更新。</p>\n<p style=\"background:rgb(255, 255, 255)\">&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;检测结果信息见附件。</p>\n<p style=\"text-align:justify;background-color:rgb(255, 255, 255)\"></p>\n<a href=\"https://www.10086.cn/uploadBaseDir/content/pdf/20261214/20261214150541142nJa.pdf\" target=\"_blank\" download=\"附件、2024年湖北无线网网络优化第三批工程.pdf\">附件、2024年湖北无线网网络优化第三批工程.pdf</a><br>\n<p></p>\n<p style=\"text-align:right;background:rgb(255, 255, 255)\"><br>\n</p>\n<p style=\"text-align:right;background:rgb(255, 255, 255)\">中国移动通信集团湖北有限公司</p>\n<p style=\"text-align:right;background:rgb(255,255,255)\">2026年12月14日</p>\n<p><br>\n</p>",
+   "attachments": [
+    {
+     "name": "附件、2024年湖北无线网网络优化第三批工程.pdf",
+     "url": "https://www.10086.cn/uploadBaseDir/content/pdf/20261214/20261214150541142nJa.pdf"
+    }
+   ]
+  },
   {
    "id": "56420",
    "title": "中国移动5G网络七期湖北无线网基站设备安装二阶段工程_襄阳分公司基站电磁环境检测结果公开",
@@ -11016,6 +11032,6 @@
  ],
  "section": "hubei",
  "name": "湖北",
- "active": 1361,
+ "active": 1362,
  "removed": 0
 }
