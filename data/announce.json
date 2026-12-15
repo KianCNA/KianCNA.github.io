@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 13:02",
+ "updated": "2026-12-15 13:37",
  "count": 176,
  "items": [
+  {
+   "id": "56458",
+   "prov": "jilin",
+   "prov_name": "吉林",
+   "title": "流量优先级使用顺序公告",
+   "date": "2026-12-15",
+   "summary": "尊敬的客户： 流量优先级使用顺序公告如下： 1、当个人客户同时拥有多款国内流量套餐时，流量优先级整体规则如下（A代表最高优先级）： A、时间定向短时流量（如小时",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56458.html",
+   "status": "on"
+  },
   {
    "id": "56457",
    "prov": "shandong",
@@ -1253,16 +1263,6 @@
    "status": "on"
   },
   {
-   "id": "54702",
-   "prov": "jilin",
-   "prov_name": "吉林",
-   "title": "吉林移动部分套餐免费升级公告",
-   "date": "2026-03-27",
-   "summary": "尊敬的客户： 您好！为感谢您的长期支持，更好满足您的通信需求，吉林移动将为部分套餐客户免费升级套内资源，具体如下： 一、升级时间 2026年4月1日起正式生效 ",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_54702.html",
-   "status": "on"
-  },
-  {
    "id": "54675",
    "prov": "guizhou",
    "prov_name": "贵州",
@@ -1815,10 +1815,10 @@
   {
    "section": "jilin",
    "name": "吉林",
-   "count": 102,
-   "active": 102,
+   "count": 103,
+   "active": 103,
    "removed": 0,
-   "updated": "2026-12-07 14:59"
+   "updated": "2026-12-15 13:37"
   },
   {
    "section": "heilongjiang",

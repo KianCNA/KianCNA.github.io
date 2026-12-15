@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-07 14:59",
- "count": 102,
+ "updated": "2026-12-15 13:37",
+ "count": 103,
  "items": [
+  {
+   "id": "56458",
+   "title": "流量优先级使用顺序公告",
+   "date": "2026-12-15",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/jl/index_431_431_detail_56458.html",
+   "status": "on",
+   "first_seen": "2026-12-15 13:37",
+   "summary": "尊敬的客户： 流量优先级使用顺序公告如下： 1、当个人客户同时拥有多款国内流量套餐时，流量优先级整体规则如下（A代表最高优先级）： A、时间定向短时流量（如小时包、日包套餐等）→B、业务定向流量→C、统付类流量套餐→D、假日流量包、闲时流量",
+   "content": "<p></p>\n<p></p>\n<p>尊敬的客户：</p>\n<p><br>\n</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp;流量优先级使用顺序公告如下：</p>\n<p><br>\n</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 1、当个人客户同时拥有多款国内流量套餐时，流量优先级整体规则如下（A代表最高优先级）：<br>\n&nbsp; &nbsp; &nbsp; &nbsp; A、时间定向短时流量（如小时包、日包套餐等）→B、业务定向流量→C、统付类流量套餐→D、假日流量包、闲时流量包、短期流量包（如3天包、5天包、7天包等）→E、区域、专网定向流量→F、国内包月流量→G、区域套外流量包→H、国内套外流量包、大中华流量→I、国内包季度、包半年、包年流量套餐→J、流量安心服务、达量限速类套餐<br>\n&nbsp; &nbsp; &nbsp; &nbsp; 2、按照以上优先级顺序规则，当用户办理多款同一优先级下的套餐时，流量使用顺序按以下规则依次使用（a代表最高优先级规则）：a、上月结转至当月流量→b、不可结转至次月的流量→c、支持结转至次月的流量→d、订购结束时间先到期先用→e、主资费套餐内流量→f、叠加包套餐内流量→g、套餐内可共享的流量→h、套餐内不可共享的流量。<br>\n&nbsp; &nbsp; &nbsp; &nbsp; 3、集团行业应用类套餐使用优先级不在此规则范围内，以具体集团客户合作协议内容为准。<br>\n&nbsp; &nbsp; &nbsp; &nbsp; 4、特殊计费模型类套餐：日租卡类套餐流量扣减顺序以具体业务宣传及查询为准。<br>\n&nbsp; &nbsp; &nbsp; &nbsp; 注：2018年8月17日起，当用户同时办理达量限速类套餐和普通国内流量套餐时，达量限速类套餐优先级低于其他国内流量套餐。</p>\n<p><br>\n</p>\n<p><br>\n<br>\n<br>\n<br>\n<br>\n</p>\n<p><br>\n</p>\n<p></p>\n<p><br>\n</p>\n<p></p>\n<p></p>\n<p style=\"text-align:right\"><br>\n</p>\n<p style=\"text-align:right\"><br>\n</p>\n<p style=\"text-align:right\"></p>\n<p style=\"color:rgb(255, 0, 0);text-align:right\">中国移动通信集团吉林有限公司</p>\n<p style=\"color:rgb(255, 0, 0);text-align:right\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2026年12月15日</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p style=\"text-align:right\"></p>",
+   "attachments": []
+  },
   {
    "id": "56364",
    "title": "公众WLAN业务下线公告",
@@ -852,6 +863,6 @@
  ],
  "section": "jilin",
  "name": "吉林",
- "active": 102,
+ "active": 103,
  "removed": 0
 }
