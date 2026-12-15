@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 08:56",
+ "updated": "2026-12-15 09:32",
  "count": 176,
  "items": [
+  {
+   "id": "56456",
+   "prov": "hebei",
+   "prov_name": "河北",
+   "title": "中国移动河北公司2026年基站电磁环境监测结果公示",
+   "date": "2026-12-15",
+   "summary": "根据生态环境部(原环境保护部)、工业和信息化部、中国电信集团有限公司、中国移动通信集团公司、中国联合网络通信集团有限公司和中国铁塔股份有限公司共同签署的《通信基",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/he/index_311_311_detail_56456.html",
+   "status": "on"
+  },
   {
    "id": "56455",
    "prov": "neimenggu",
@@ -1173,16 +1183,6 @@
    "status": "on"
   },
   {
-   "id": "53682",
-   "prov": "hebei",
-   "prov_name": "河北",
-   "title": "关于逐步开展2G网络升级的公告",
-   "date": "2026-08-19",
-   "summary": "",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/he/index_311_311_detail_53682.html",
-   "status": "on"
-  },
-  {
    "id": "55633",
    "prov": "jiangxi",
    "prov_name": "江西",
@@ -1783,10 +1783,10 @@
   {
    "section": "hebei",
    "name": "河北",
-   "count": 35,
-   "active": 35,
+   "count": 36,
+   "active": 36,
    "removed": 0,
-   "updated": "2026-12-04 15:31"
+   "updated": "2026-12-15 09:32"
   },
   {
    "section": "shanxi",
