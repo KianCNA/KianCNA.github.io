@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 16:54",
+ "updated": "2026-12-17 17:23",
  "count": 176,
  "items": [
   {
@@ -203,6 +203,16 @@
    "status": "on"
   },
   {
+   "id": "56478",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于移动爱购商城会员产品流量礼包升级更名的公告",
+   "date": "2026-12-14",
+   "summary": "尊敬的客户： 为持续优化会员权益体系、丰富会员选择，自2026年12月18日起，任我选系列会员原有的“流量礼包”将升级更名为“好礼月月领”（具体可领取权益以实际",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56478.html",
+   "status": "on"
+  },
+  {
    "id": "56455",
    "prov": "neimenggu",
    "prov_name": "内蒙古",
@@ -400,16 +410,6 @@
    "date": "2026-12-10",
    "summary": "尊敬的客户： 您好！ 为向您提供更优质的通信服务，我公司将于2026年12月10日23:00-次日7:00进行系统升级，期间可能会影响电子渠道等各类业务的查询和",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56427.html",
-   "status": "on"
-  },
-  {
-   "id": "56424",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月17日系统升级公告",
-   "date": "2026-12-10",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月17日22:00至次日10:00进行业务支撑系统升级，调整期间，全省营业系统、10086系统业",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56424.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4359,
-   "active": 4359,
+   "count": 4360,
+   "active": 4360,
    "removed": 0,
-   "updated": "2026-12-15 17:24"
+   "updated": "2026-12-17 17:23"
   },
   {
    "section": "zhejiang",
