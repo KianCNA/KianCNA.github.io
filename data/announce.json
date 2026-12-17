@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 17:23",
+ "updated": "2026-12-17 18:00",
  "count": 176,
  "items": [
+  {
+   "id": "56479",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "系统升级通知",
+   "date": "2026-12-17",
+   "summary": "为提升服务水平，我公司将于2026年12月21日23:00至12月22日7:00期间对业务系统进行升级。届时，营业厅、银行代收、短信营业厅、网上营业厅、中国移动",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56479.html",
+   "status": "on"
+  },
   {
    "id": "56476",
    "prov": "neimenggu",
@@ -470,16 +480,6 @@
    "date": "2026-12-09",
    "summary": "尊敬的中国移动客户： 为了给您提供更加优质的AI豆服务，中国移动计划于2026年12月15日23:00至12月16日07:00对AI豆相关系统进行升级。升级期间",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/gx/index_771_771_detail_56400.html",
-   "status": "on"
-  },
-  {
-   "id": "56377",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "关于部分业务活动下线通告",
-   "date": "2026-12-08",
-   "summary": "尊敬的客户：您好！ 为持续优化宽带业务结构，推进产品迭代升级，我公司将于2026年12月9日起下线部分业务活动。由于业务调整给您带来的不便敬请谅解，感谢您对中国",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56377.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 81,
-   "active": 81,
+   "count": 82,
+   "active": 82,
    "removed": 0,
-   "updated": "2026-12-16 10:00"
+   "updated": "2026-12-17 18:00"
   },
   {
    "section": "guangdong",
