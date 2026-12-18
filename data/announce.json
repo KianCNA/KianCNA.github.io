@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-18 17:09",
+ "updated": "2026-12-18 17:45",
  "count": 176,
  "items": [
+  {
+   "id": "56498",
+   "prov": "guizhou",
+   "prov_name": "贵州",
+   "title": "关于中国移动通信集团贵州有限公司2026年通信基站电磁环境监测信息的公示（第四期）",
+   "date": "2026-12-18",
+   "summary": "尊敬的用户： 您好！ 根据生态环境部《通信基站环境保护工作备忘录》相关要求，中国移动通信集团贵州有限公司各市州公司分别对应监测移动通信基站进行了电磁辐射监测，监",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gz/index_851_851_detail_56498.html",
+   "status": "on"
+  },
+  {
+   "id": "56497",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于部分限时优惠不再延期的公告",
+   "date": "2026-12-18",
+   "summary": "尊敬的客户： 我公司将对“自选套餐流量包50元（2022版）”等产品中提供至2026年12月31日的限时优惠不再延期。具体涉及的产品及优惠权益详见附件。 感谢您",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56497.html",
+   "status": "on"
+  },
+  {
+   "id": "56496",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于部分限时优惠延期的公告",
+   "date": "2026-12-18",
+   "summary": "尊敬的客户： 我公司将对“4G飞享套餐18元”等产品中提供至2026年12月31日的数据业务体验权益延期至2027年12月31日，具体涉及的产品及优惠权益详见附",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56496.html",
+   "status": "on"
+  },
   {
    "id": "56492",
    "prov": "jiangsu",
@@ -40,16 +70,6 @@
    "date": "2026-12-18",
    "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月24日0:00至6:00进行相关网络调整工作，届时可能会影响苏州地区移动用户的语音、手机上网业",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56489.html",
-   "status": "on"
-  },
-  {
-   "id": "56488",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月23日系统升级公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月23日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56488.html",
    "status": "on"
   },
   {
@@ -260,16 +280,6 @@
    "date": "2026-12-15",
    "summary": "尊敬的客户： 您好！感谢您一直以来对天津移动云盘的支持与信任。为持续优化产品服务，我公司将于2027年1月1日起，对天津移动云盘8T云空间包的部分权益进行调整，",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/tj/index_220_220_detail_56462.html",
-   "status": "on"
-  },
-  {
-   "id": "56461",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于2026年5G八期第三批无线主设备等项目8批次派工单基站电磁环境现状检测结果的公示",
-   "date": "2026-12-15",
-   "summary": "尊敬的客户： 根据《关于印发通信基站环境保护工作备忘录的通知》(环办辐射函[2017]1990号)，我公司委托中捷通信有限公司对登记备案的2026年5G八期第三",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56461.html",
    "status": "on"
   },
   {
@@ -1263,16 +1273,6 @@
    "status": "on"
   },
   {
-   "id": "54675",
-   "prov": "guizhou",
-   "prov_name": "贵州",
-   "title": "关于中国移动通信集团贵州有限公司2026年通信基站电磁环境监测信息的公示（第一期）",
-   "date": "2026-03-24",
-   "summary": "尊敬的用户： 你好！ 根据生态环境部《通信基站环境保护工作备忘录》相关要求，中国移动通信集团贵州有限公司各市州公司分别对应监测移动通信基站进行了电磁辐射监测，监",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gz/index_851_851_detail_54675.html",
-   "status": "on"
-  },
-  {
    "id": "54646",
    "prov": "xinjiang",
    "prov_name": "新疆",
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4365,
-   "active": 4365,
+   "count": 4369,
+   "active": 4369,
    "removed": 0,
-   "updated": "2026-12-18 17:09"
+   "updated": "2026-12-18 17:45"
   },
   {
    "section": "zhejiang",
@@ -1951,10 +1951,10 @@
   {
    "section": "guizhou",
    "name": "贵州",
-   "count": 111,
-   "active": 111,
+   "count": 112,
+   "active": 112,
    "removed": 0,
-   "updated": "2026-11-04 14:59"
+   "updated": "2026-12-18 17:45"
   },
   {
    "section": "yunnan",

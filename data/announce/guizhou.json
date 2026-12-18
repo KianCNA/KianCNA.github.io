@@ -1,7 +1,27 @@
 {
- "updated": "2026-11-04 14:59",
- "count": 111,
+ "updated": "2026-12-18 17:45",
+ "count": 112,
  "items": [
+  {
+   "id": "56498",
+   "title": "关于中国移动通信集团贵州有限公司2026年通信基站电磁环境监测信息的公示（第四期）",
+   "date": "2026-12-18",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/gz/index_851_851_detail_56498.html",
+   "status": "on",
+   "first_seen": "2026-12-18 17:44",
+   "summary": "尊敬的用户： 您好！ 根据生态环境部《通信基站环境保护工作备忘录》相关要求，中国移动通信集团贵州有限公司各市州公司分别对应监测移动通信基站进行了电磁辐射监测，监测结果表明，已建基站电磁辐射影响满足《电磁辐射控制限制》（GB8702-2014",
+   "content": "<p>尊敬的用户：</p>\n<p>&nbsp; &nbsp; &nbsp; 您好！<br>\n&nbsp; &nbsp; &nbsp; 根据生态环境部《通信基站环境保护工作备忘录》相关要求，中国移动通信集团贵州有限公司各市州公司分别对应监测移动通信基站进行了电磁辐射监测，监测结果表明，已建基站电磁辐射影响满足《电磁辐射控制限制》（GB8702-2014）等标准要求。<br>\n&nbsp; &nbsp; &nbsp; 现对2026年第四期监测结果进行公示，公司内容包括基站名称、基站建设地点、基站备案信息、基站监测合格结果、监测单位，具体站点详见附件。</p>\n<p>&nbsp; &nbsp; &nbsp; 特此公告。<br>\n&nbsp; &nbsp; &nbsp;&nbsp;<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/20261218163714124FdL.xlsx\" target=\"_blank\" download=\"附件1：基站电磁辐射环境监测结果公开表（新建基站2026年第四期).xlsx\">附件1：基站电磁辐射环境监测结果公开表（新建基站2026年第四期).xlsx</a></p>\n<p>&nbsp; &nbsp; &nbsp;&nbsp;<a href=\"https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/202612181637307959L2.xlsx\" target=\"_blank\" download=\"附件2：基站电磁辐射环境监测结果公开表（存量基站2026年第四期).xlsx\">附件2：基站电磁辐射环境监测结果公开表（存量基站2026年第四期).xlsx</a></p>\n<p>&nbsp;</p>\n<p><br>\n</p>\n<p><br>\n</p>\n<p></p>\n<p><br>\n</p>\n<p><br>\n</p>\n<div><br>\n</div><br>\n&nbsp; &nbsp;<br>\n<div style=\"text-align:right\">中国移动通信集团贵州有限公司&nbsp;</div><div style=\"text-align:right\">2026年12月18日&nbsp;</div>",
+   "attachments": [
+    {
+     "name": "附件1：基站电磁辐射环境监测结果公开表（新建基站2026年第四期).xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/20261218163714124FdL.xlsx"
+    },
+    {
+     "name": "附件2：基站电磁辐射环境监测结果公开表（存量基站2026年第四期).xlsx",
+     "url": "https://www.10086.cn/uploadBaseDir/content/xlsx/20261218/202612181637307959L2.xlsx"
+    }
+   ]
+  },
   {
    "id": "56127",
    "title": "中国移动通信集团贵州有限公司 2026年属地权益合作方招募_中选结果公示",
@@ -923,6 +943,6 @@
  ],
  "section": "guizhou",
  "name": "贵州",
- "active": 111,
+ "active": 112,
  "removed": 0
 }
