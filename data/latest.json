@@ -1,207 +1,207 @@
 {
-  "updated": "2026-12-18 02:43:11",
+  "updated": "2026-12-18 03:14:09",
   "default": "beijing",
   "sections": [
     {
       "section": "quanguo",
       "name": "全网(全国)",
       "total": 2838,
-      "updated": "2026-12-18 02:20:23"
+      "updated": "2026-12-18 02:55:22"
     },
     {
       "section": "anhui",
       "name": "安徽",
       "total": 1133,
-      "updated": "2026-12-18 02:28:21"
+      "updated": "2026-12-18 02:59:51"
     },
     {
       "section": "beijing",
       "name": "北京",
       "total": 1387,
-      "updated": "2026-12-18 02:20:56"
+      "updated": "2026-12-18 02:55:54"
     },
     {
       "section": "chongqing",
       "name": "重庆",
-      "total": 1261,
-      "updated": "2026-12-18 02:37:01"
+      "total": 1262,
+      "updated": "2026-12-18 03:08:24"
     },
     {
       "section": "fujian",
       "name": "福建",
       "total": 1495,
-      "updated": "2026-12-18 02:29:04"
+      "updated": "2026-12-18 03:00:11"
     },
     {
       "section": "gansu",
       "name": "甘肃",
       "total": 1441,
-      "updated": "2026-12-18 02:41:40"
+      "updated": "2026-12-18 03:11:02"
     },
     {
       "section": "guangdong",
       "name": "广东",
       "total": 3316,
-      "updated": "2026-12-18 02:35:23"
+      "updated": "2026-12-18 03:06:52"
     },
     {
       "section": "guangxi",
       "name": "广西",
       "total": 1192,
-      "updated": "2026-12-18 02:36:11"
+      "updated": "2026-12-18 03:07:12"
     },
     {
       "section": "guizhou",
       "name": "贵州",
       "total": 529,
-      "updated": "2026-12-18 02:37:57"
+      "updated": "2026-12-18 03:09:17"
     },
     {
       "section": "hainan",
       "name": "海南",
       "total": 936,
-      "updated": "2026-12-18 02:36:33"
+      "updated": "2026-12-18 03:07:37"
     },
     {
       "section": "hebei",
       "name": "河北",
       "total": 2478,
-      "updated": "2026-12-18 02:23:24"
+      "updated": "2026-12-18 02:56:36"
     },
     {
       "section": "heilongjiang",
       "name": "黑龙江",
       "total": 493,
-      "updated": "2026-12-18 02:25:26"
+      "updated": "2026-12-18 02:58:19"
     },
     {
       "section": "henan",
       "name": "河南",
       "total": 4110,
-      "updated": "2026-12-18 02:31:41"
+      "updated": "2026-12-18 03:03:16"
     },
     {
       "section": "hubei",
       "name": "湖北",
       "total": 1206,
-      "updated": "2026-12-18 02:32:04"
+      "updated": "2026-12-18 03:03:50"
     },
     {
       "section": "hunan",
       "name": "湖南",
       "total": 1544,
-      "updated": "2026-12-18 02:33:04"
+      "updated": "2026-12-18 03:04:26"
     },
     {
       "section": "jiangsu",
       "name": "江苏",
       "total": 1787,
-      "updated": "2026-12-18 02:26:13"
+      "updated": "2026-12-18 02:59:05"
     },
     {
       "section": "jiangxi",
       "name": "江西",
       "total": 2286,
-      "updated": "2026-12-18 02:29:49"
+      "updated": "2026-12-18 03:00:41"
     },
     {
       "section": "jilin",
       "name": "吉林",
       "total": 930,
-      "updated": "2026-12-18 02:25:03"
+      "updated": "2026-12-18 02:58:03"
     },
     {
       "section": "liaoning",
       "name": "辽宁",
       "total": 833,
-      "updated": "2026-12-18 02:24:42"
+      "updated": "2026-12-18 02:57:35"
     },
     {
       "section": "neimenggu",
       "name": "内蒙古",
       "total": 958,
-      "updated": "2026-12-18 02:24:26"
+      "updated": "2026-12-18 02:57:19"
     },
     {
       "section": "ningxia",
       "name": "宁夏",
       "total": 1345,
-      "updated": "2026-12-18 02:42:32"
+      "updated": "2026-12-18 03:12:04"
     },
     {
       "section": "qinghai",
       "name": "青海",
       "total": 536,
-      "updated": "2026-12-18 02:41:57"
+      "updated": "2026-12-18 03:11:17"
     },
     {
       "section": "shaanxi",
       "name": "陕西",
       "total": 697,
-      "updated": "2026-12-18 02:40:30"
+      "updated": "2026-12-18 03:10:27"
     },
     {
       "section": "shandong",
       "name": "山东",
       "total": 1917,
-      "updated": "2026-12-18 02:30:36"
+      "updated": "2026-12-18 03:01:05"
     },
     {
       "section": "shanghai",
       "name": "上海",
       "total": 938,
-      "updated": "2026-12-18 02:25:49"
+      "updated": "2026-12-18 02:58:35"
     },
     {
       "section": "shanxi",
       "name": "山西",
       "total": 1395,
-      "updated": "2026-12-18 02:23:46"
+      "updated": "2026-12-18 02:57:02"
     },
     {
       "section": "sichuan",
       "name": "四川",
       "total": 1684,
-      "updated": "2026-12-18 02:37:38"
+      "updated": "2026-12-18 03:09:01"
     },
     {
       "section": "tianjin",
       "name": "天津",
       "total": 685,
-      "updated": "2026-12-18 02:21:14"
+      "updated": "2026-12-18 02:56:10"
     },
     {
       "section": "xinjiang",
       "name": "新疆",
       "total": 1243,
-      "updated": "2026-12-18 02:43:11"
+      "updated": "2026-12-18 03:14:09"
     },
     {
       "section": "xizang",
       "name": "西藏",
       "total": 702,
-      "updated": "2026-12-18 02:40:10"
+      "updated": "2026-12-18 03:10:09"
     },
     {
       "section": "yunnan",
       "name": "云南",
       "total": 1537,
-      "updated": "2026-12-18 02:39:51"
+      "updated": "2026-12-18 03:09:53"
     },
     {
       "section": "zhejiang",
       "name": "浙江",
       "total": 1379,
-      "updated": "2026-12-18 02:26:33"
+      "updated": "2026-12-18 02:59:23"
     }
   ],
   "quanguo_total": 2838,
-  "prov_total": 42905,
+  "prov_total": 42906,
   "prov_dist": {
     "个人资费": {
-      "营销活动": 11809,
-      "套餐": 12018,
-      "加装包": 15291,
+      "营销活动": 11808,
+      "套餐": 12016,
+      "加装包": 15295,
       "其他业务": 584,
       "流量包": 163
     },
@@ -247,14 +247,14 @@
       }
     },
     "chongqing": {
-      "total": 1261,
-      "personal": 1135,
+      "total": 1262,
+      "personal": 1136,
       "gq": 126,
       "dist": {
         "个人资费": {
           "套餐": 258,
           "营销活动": 222,
-          "加装包": 655
+          "加装包": 656
         },
         "政企资费": {
           "营销活动": 102,
@@ -424,9 +424,9 @@
       "gq": 129,
       "dist": {
         "个人资费": {
-          "营销活动": 233,
-          "加装包": 559,
-          "套餐": 285
+          "营销活动": 232,
+          "加装包": 562,
+          "套餐": 283
         },
         "政企资费": {
           "营销活动": 10,
