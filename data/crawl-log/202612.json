@@ -2,17 +2,6 @@
   "month": "202612",
   "runs": [
     {
-      "run_id": "48712346263",
-      "mode": "full",
-      "trigger": "workflow_dispatch",
-      "started_at": "2026-12-11T04:19:29Z",
-      "finished_at": "2026-12-11T04:41:04Z",
-      "duration_sec": 1295,
-      "sections": 32,
-      "items": 46240,
-      "status": "success"
-    },
-    {
       "run_id": "48716348109",
       "mode": "full",
       "trigger": "workflow_dispatch",
@@ -4397,6 +4386,17 @@
       "started_at": "2026-12-21T21:15:24Z",
       "finished_at": "2026-12-21T21:42:20Z",
       "duration_sec": 1616,
+      "sections": 32,
+      "items": 46049,
+      "status": "success"
+    },
+    {
+      "run_id": "50908020498",
+      "mode": "full",
+      "trigger": "workflow_dispatch",
+      "started_at": "2026-12-21T21:53:32Z",
+      "finished_at": "2026-12-21T22:22:41Z",
+      "duration_sec": 1749,
       "sections": 32,
       "items": 46049,
       "status": "success"
