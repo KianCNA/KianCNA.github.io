@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-28 17:20",
+ "updated": "2026-12-28 17:53",
  "count": 176,
  "items": [
+  {
+   "id": "56558",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于2027年1月1日起移动请你活动调整的公告",
+   "date": "2026-12-28",
+   "summary": "尊敬的客户： 移动请你吃美食/移动请你喝一杯活动将于2027年1月1日起进行以下调整： 1、因权益合作方供货调整，将于2027年1月1日起，“淘宝闪购50元券包",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56558.html",
+   "status": "on"
+  },
   {
    "id": "56555",
    "prov": "yunnan",
@@ -460,16 +470,6 @@
    "date": "2026-12-18",
    "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月30日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的物联网上网业务的正常",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56492.html",
-   "status": "on"
-  },
-  {
-   "id": "56491",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月29日系统升级公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月29日0:00至6:00进行相关网络调整工作，届时可能会影响南京、苏州地区移动用户的语音、手机",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56491.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4371,
-   "active": 4371,
+   "count": 4372,
+   "active": 4372,
    "removed": 0,
-   "updated": "2026-12-23 18:34"
+   "updated": "2026-12-28 17:53"
   },
   {
    "section": "zhejiang",
