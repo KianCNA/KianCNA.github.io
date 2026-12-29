@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-29 16:36",
+ "updated": "2026-12-29 17:10",
  "count": 176,
  "items": [
+  {
+   "id": "56574",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2027年1月7日系统升级公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月7日0:00至6:00进行相关网络调整工作，届时可能会影响南京地区移动用户的语音、手机上网业务的",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56574.html",
+   "status": "on"
+  },
+  {
+   "id": "56573",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2027年1月6日系统升级公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月6日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联网电",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56573.html",
+   "status": "on"
+  },
+  {
+   "id": "56572",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2027年1月5日系统升级公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月5日0:00至6:00进行相关网络调整工作，届时可能会影响无锡、南京、常州、南通、徐州、淮安地区",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56572.html",
+   "status": "on"
+  },
   {
    "id": "56571",
    "prov": "shandong",
@@ -470,36 +500,6 @@
    "date": "2026-12-18",
    "summary": "尊敬的用户： 您好！ 根据生态环境部《通信基站环境保护工作备忘录》相关要求，中国移动通信集团贵州有限公司各市州公司分别对应监测移动通信基站进行了电磁辐射监测，监",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/gz/index_851_851_detail_56498.html",
-   "status": "on"
-  },
-  {
-   "id": "56497",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于部分限时优惠不再延期的公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 我公司将对“自选套餐流量包50元（2022版）”等产品中提供至2026年12月31日的限时优惠不再延期。具体涉及的产品及优惠权益详见附件。 感谢您",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56497.html",
-   "status": "on"
-  },
-  {
-   "id": "56496",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于部分限时优惠延期的公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 我公司将对“4G飞享套餐18元”等产品中提供至2026年12月31日的数据业务体验权益延期至2027年12月31日，具体涉及的产品及优惠权益详见附",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56496.html",
-   "status": "on"
-  },
-  {
-   "id": "56492",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "2026年12月30日系统升级公告",
-   "date": "2026-12-18",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2026年12月30日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的物联网上网业务的正常",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56492.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4372,
-   "active": 4372,
+   "count": 4375,
+   "active": 4375,
    "removed": 0,
-   "updated": "2026-12-28 17:53"
+   "updated": "2026-12-29 17:10"
   },
   {
    "section": "zhejiang",
