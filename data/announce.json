@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-29 15:31",
+ "updated": "2026-12-29 16:02",
  "count": 176,
  "items": [
+  {
+   "id": "56571",
+   "prov": "shandong",
+   "prov_name": "山东",
+   "title": "关于山东移动12月29日晚系统维护公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的移动用户： 您好！ 为提升系统性能给客户提供更好的服务，2026年12月29日晚23:00点至次日7:00点我公司将进行系统紧急维护升级，升级期间会停止营",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sd/index_531_531_detail_56571.html",
+   "status": "on"
+  },
+  {
+   "id": "56570",
+   "prov": "shanxi",
+   "prov_name": "山西",
+   "title": "中国移动通信集团山西有限公司合作电子渠道招募公告",
+   "date": "2026-12-29",
+   "summary": "为更好地为消费者提供便捷的通信产品和服务，中国移动通信集团山西有限公司（以下简称“山西移动”）本着“合作、共赢”的原则，面向社会公开招募电子渠道合作伙伴。 一、",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56570.html",
+   "status": "on"
+  },
   {
    "id": "56569",
    "prov": "hubei",
@@ -1033,16 +1053,6 @@
    "status": "on"
   },
   {
-   "id": "56238",
-   "prov": "shandong",
-   "prov_name": "山东",
-   "title": "中国移动通信集团山东有限公司敏感个人信息及未满十四周岁未成年人个人信息处理规则",
-   "date": "2026-11-20",
-   "summary": "尊敬的移动用户： 您好！ 我们依据《个人信息保护法》《未成年人保护法》《儿童个人信息网络保护规定》《未成年人网络保护条例》等法律法规，特向您清晰、透明地说明我们",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sd/index_531_531_detail_56238.html",
-   "status": "on"
-  },
-  {
    "id": "56231",
    "prov": "beijing",
    "prov_name": "北京",
@@ -1080,16 +1090,6 @@
    "date": "2026-11-10",
    "summary": "中国移动通信集团山西有限公司【吕梁】分公司（以下简称：【吕梁】移动）2026年第6批自控厅委托加盟合作伙伴评估引入项目（项目编号：LL202606）已按照相关规",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56179.html",
-   "status": "on"
-  },
-  {
-   "id": "56142",
-   "prov": "shanxi",
-   "prov_name": "山西",
-   "title": "2026年大同分公司委托加盟店合作伙伴评估引入公告",
-   "date": "2026-11-06",
-   "summary": "本项目为中国移动通信集团山西有限公司【大同】分公司（以下简称：【大同】移动）集中评估引入，评估引入主体为中国移动通信集团山西有限公司【大同】分公司。该项目具备引",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/sx/index_351_351_detail_56142.html",
    "status": "on"
   },
   {
@@ -1791,10 +1791,10 @@
   {
    "section": "shanxi",
    "name": "山西",
-   "count": 47,
-   "active": 47,
+   "count": 48,
+   "active": 48,
    "removed": 0,
-   "updated": "2026-12-28 15:28"
+   "updated": "2026-12-29 16:02"
   },
   {
    "section": "neimenggu",
@@ -1879,10 +1879,10 @@
   {
    "section": "shandong",
    "name": "山东",
-   "count": 30,
-   "active": 30,
+   "count": 31,
+   "active": 31,
    "removed": 0,
-   "updated": "2026-12-21 10:57"
+   "updated": "2026-12-29 16:02"
   },
   {
    "section": "henan",
