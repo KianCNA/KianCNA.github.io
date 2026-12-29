@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-29 17:10",
+ "updated": "2026-12-29 17:45",
  "count": 176,
  "items": [
+  {
+   "id": "56576",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2027年1月12日系统升级公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月12日0:00至6:00进行相关网络调整工作，届时可能会影响全省物联网用户的上网、开销户、停复机",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56576.html",
+   "status": "on"
+  },
+  {
+   "id": "56575",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "2027年1月8日系统升级公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月8日0:00至6:00进行相关网络调整工作，届时可能会影响全省移动用户的语音、手机上网、互联网电",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56575.html",
+   "status": "on"
+  },
   {
    "id": "56574",
    "prov": "jiangsu",
@@ -103,6 +123,16 @@
    "status": "on"
   },
   {
+   "id": "56577",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于任我选系列会员产品权益调整的公告",
+   "date": "2026-12-28",
+   "summary": "尊敬的客户： 因合作权益方供货调整，我公司将于2027年1月1日针对腾讯视频VIP月卡做如下调整： 1、原加价5元，调整为需支付3元领取腾讯视频VIP月会员，涉",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56577.html",
+   "status": "on"
+  },
+  {
    "id": "56559",
    "prov": "neimenggu",
    "prov_name": "内蒙古",
@@ -110,16 +140,6 @@
    "date": "2026-12-28",
    "summary": "尊敬的用户： 您好！ 因业务发展调整，2027年2月1日起，我公司部分产品将停止服务，已订购相关业务将自停服日统一终止，不再产生订购关系，不再产生相关费用。带来",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/nm/index_471_471_detail_56559.html",
-   "status": "on"
-  },
-  {
-   "id": "56558",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于2027年1月1日起移动请你活动调整的公告",
-   "date": "2026-12-28",
-   "summary": "尊敬的客户： 移动请你吃美食/移动请你喝一杯活动将于2027年1月1日起进行以下调整： 1、因权益合作方供货调整，将于2027年1月1日起，“淘宝闪购50元券包",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56558.html",
    "status": "on"
   },
   {
@@ -340,26 +360,6 @@
    "date": "2026-12-23",
    "summary": "尊敬的客户： 您好，为进一步提升客户服务质量，我公司计划于2026年12月23日23:00至12月24日7:00对业务系统进行升级，届时我公司所有服务渠道将暂停",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/sh/index_210_210_detail_56522.html",
-   "status": "on"
-  },
-  {
-   "id": "56533",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于部分套餐升级的公告",
-   "date": "2026-12-22",
-   "summary": "尊敬的客户： 为给您提供更优质的服务，我公司将于2027年1月1日对部分套餐内容进行优化升级： 1、涉及产品：涉及套餐共计16款，详细套餐见附件。 2、服务调整",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56533.html",
-   "status": "on"
-  },
-  {
-   "id": "56532",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于任我选（公交版）产品升级调整的公告",
-   "date": "2026-12-22",
-   "summary": "尊敬的客户： 为给客户提供更优质的服务，我公司将于2027年1月1日对任我选（公交版）会员进行优化升级： 1、原任我选（公交版）会员将升级更名为“任我选会员5元",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56532.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4375,
-   "active": 4375,
+   "count": 4378,
+   "active": 4378,
    "removed": 0,
-   "updated": "2026-12-29 17:10"
+   "updated": "2026-12-29 17:45"
   },
   {
    "section": "zhejiang",
