@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-30 08:49",
+ "updated": "2026-12-30 09:21",
  "count": 176,
  "items": [
+  {
+   "id": "56580",
+   "prov": "hunan",
+   "prov_name": "湖南",
+   "title": "关于5G云套餐-139.9元档等套餐内权益升级的公告",
+   "date": "2026-12-29",
+   "summary": "尊敬的用户： 您好！ 为进一步优化用户体验，我司拟12月30日对5G云套餐-139.9元档等套餐资费中5G服务权益进行升级，具体升级如下： 方案编号 资费名称 ",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56580.html",
+   "status": "on"
+  },
   {
    "id": "56576",
    "prov": "jiangsu",
@@ -290,16 +300,6 @@
    "date": "2026-12-23",
    "summary": "尊敬的客户： 您好！ 由于公司内业务调整，移动高清9款资费产品将于2026年12月31日24:00正式下线，下线后将停止相关服务。业务下线后，不再收取任何功能费",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hl/index_451_451_detail_56529.html",
-   "status": "on"
-  },
-  {
-   "id": "56528",
-   "prov": "hunan",
-   "prov_name": "湖南",
-   "title": "湖南移动2026年各区域监测情况汇总表",
-   "date": "2026-12-23",
-   "summary": "",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56528.html",
    "status": "on"
   },
   {
@@ -1903,10 +1903,10 @@
   {
    "section": "hunan",
    "name": "湖南",
-   "count": 92,
-   "active": 92,
+   "count": 93,
+   "active": 93,
    "removed": 0,
-   "updated": "2026-12-29 14:30"
+   "updated": "2026-12-30 09:21"
   },
   {
    "section": "guangdong",
