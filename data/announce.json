@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 11:26",
+ "updated": "2026-12-31 11:53",
  "count": 176,
  "items": [
+  {
+   "id": "56595",
+   "prov": "jiangsu",
+   "prov_name": "江苏",
+   "title": "关于骑士卡中骑行险权益下线公告",
+   "date": "2026-12-31",
+   "summary": "尊敬的客户： 因权益合作方产品调整，神州行骑士卡所含原骑行险权益，将于2027年1月14日下线。如您已办理神州行骑士卡，骑士险权益尚在有效期内但还未领取骑行险，",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56595.html",
+   "status": "on"
+  },
   {
    "id": "56593",
    "prov": "hubei",
@@ -220,16 +230,6 @@
    "date": "2026-12-29",
    "summary": "尊敬的湖南移动用户: 为进一步落实提质增效的工作要求，规范资费结构，我司将于2027年1月1日起停止娄底地区的“【权益超市】移动看家包（月包）（免预存）20元/",
    "page_url": "https://www.10086.cn/aboutus/news/pannounce/hn/index_731_731_detail_56560.html",
-   "status": "on"
-  },
-  {
-   "id": "56577",
-   "prov": "jiangsu",
-   "prov_name": "江苏",
-   "title": "关于任我选系列会员产品权益调整的公告",
-   "date": "2026-12-28",
-   "summary": "尊敬的客户： 因合作权益方供货调整，我公司将于2027年1月1日针对腾讯视频VIP月卡做如下调整： 1、原加价5元，调整为需支付3元领取腾讯视频VIP月会员，涉",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/js/index_250_250_detail_56577.html",
    "status": "on"
   },
   {
@@ -1839,10 +1839,10 @@
   {
    "section": "jiangsu",
    "name": "江苏",
-   "count": 4378,
-   "active": 4378,
+   "count": 4379,
+   "active": 4379,
    "removed": 0,
-   "updated": "2026-12-29 17:45"
+   "updated": "2026-12-31 11:53"
   },
   {
    "section": "zhejiang",
