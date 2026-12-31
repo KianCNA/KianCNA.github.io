@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 19:07",
+ "updated": "2026-12-31 19:47",
  "count": 176,
  "items": [
+  {
+   "id": "56601",
+   "prov": "xinjiang",
+   "prov_name": "新疆",
+   "title": "关于移动气象业务下线的公告",
+   "date": "2026-12-31",
+   "summary": "尊敬的中国移动客户： 感谢您长期以来对中国移动业务的支持与厚爱！因业务策略调整，我公司将于2027年1月31日正式下线移动气象业务。 为减少业务下线对您使用的影",
+   "page_url": "https://www.10086.cn/aboutus/news/pannounce/xj/index_991_991_detail_56601.html",
+   "status": "on"
+  },
   {
    "id": "56597",
    "prov": "heilongjiang",
@@ -1283,16 +1293,6 @@
    "status": "on"
   },
   {
-   "id": "55118",
-   "prov": "xinjiang",
-   "prov_name": "新疆",
-   "title": "新疆移动推出2026年暖心服务十件实事",
-   "date": "2026-05-25",
-   "summary": "为深入贯彻以人民为中心的发展思想，按照工信部“民有所呼，我必有应”活动要求，新疆移动开展2026年“民有所呼、我必有应”活动，推出“暖心服务十件实事”，切实提升",
-   "page_url": "https://www.10086.cn/aboutus/news/pannounce/xj/index_991_991_detail_55118.html",
-   "status": "on"
-  },
-  {
    "id": "54951",
    "prov": "liaoning",
    "prov_name": "辽宁",
@@ -2007,10 +2007,10 @@
   {
    "section": "xinjiang",
    "name": "新疆",
-   "count": 31,
-   "active": 31,
+   "count": 32,
+   "active": 32,
    "removed": 0,
-   "updated": "2026-12-31 12:34"
+   "updated": "2026-12-31 19:47"
   }
  ]
 }
