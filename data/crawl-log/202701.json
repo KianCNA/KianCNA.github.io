@@ -330,6 +330,17 @@
       "sections": 32,
       "items": 41619,
       "status": "success"
+    },
+    {
+      "run_id": "53189261019",
+      "mode": "full",
+      "trigger": "cron",
+      "started_at": "2027-01-01T19:39:47Z",
+      "finished_at": "2027-01-01T19:59:13Z",
+      "duration_sec": 1166,
+      "sections": 32,
+      "items": 41619,
+      "status": "success"
     }
   ]
 }
