@@ -1,0 +1,16 @@
+{
+  "month": "202701",
+  "runs": [
+    {
+      "run_id": "53061258013",
+      "mode": "full",
+      "trigger": "workflow_dispatch",
+      "started_at": "2027-01-01T00:19:49Z",
+      "finished_at": "2027-01-01T00:40:57Z",
+      "duration_sec": 1268,
+      "sections": 32,
+      "items": 41359,
+      "status": "success"
+    }
+  ]
+}
